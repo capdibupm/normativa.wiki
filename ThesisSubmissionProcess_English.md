@@ -11,6 +11,7 @@ You are nearing the completion of your thesis and preparing for your defense—c
 The process leading up to that day involves some bureaucracy and typically takes between **1.5 to 3 months**. The timeline depends on the meeting schedules of **CAPDIB, CAD-TIC,** and **EID**, which convene once a month (except during summer).
 
 The process is carried out partly through *Thesis* and partly via digital documents sent by email. There are three main steps:
+
 1. **Preliminary Evaluation**
 2. **Deposit Request**
 3. **Defense**
@@ -20,6 +21,7 @@ The process is carried out partly through *Thesis* and partly via digital docume
 Please keep the folders we provide for the entire process and submit them with the directory structure specified to facilitate management. Remove any forms that do not apply to your case.
 
 All information should be sent with a copy to:
+
 - **Doctoral Program in Biomedical Engineering:** `pd.ingbiomed@upm.es`
 - **Program Secretary, Josué Pagán Ortiz:** `j.pagan@upm.es`
 
@@ -27,11 +29,11 @@ All information should be sent with a copy to:
 
 ## 1) Preliminary Evaluation
 
-- **Initiate the process in _Thesis_.**
-- Complete the spreadsheet: **`IndiciosCalidad-ProgramaIB.xlsx`**.
-- Complete the activity sheet: **`Solicitud y documento de actividades formativas DIB.docx`**.
-- If requesting confidentiality in *Thesis*, complete and submit: **`Formulario_03_compromiso de confidencialidad.docx`**.
-- Submit the draft of your thesis to be sent to the expert committee.
+1. **Initiate the process in _Thesis_.**
+2. Complete the spreadsheet: **`IndiciosCalidad-ProgramaIB.xlsx`**.
+3. Complete the activity sheet: **`Solicitud y documento de actividades formativas DIB.docx`**.
+4. If requesting confidentiality in *Thesis*, complete and submit: **`Formulario_03_compromiso de confidencialidad.docx`**.
+5. Attach the draft of your thesis to be sent to the expert committee.
 
 > Although in theory CAPDs select the external reviewers and tribunal, in practice this rarely happens. You and your supervisors know the experts in your field best, especially given the diversity within our Doctoral Program. **Doctoral candidates and their supervisors** are responsible for identifying and contacting suitable experts and tribunal members.
 
@@ -39,8 +41,8 @@ To streamline the process and avoid deadline issues, during **Preliminary Evalua
 
 > **Note:** If this information is not submitted, the Preliminary Evaluation may succeed, but the Deposit Request might be delayed by at least one month, potentially compromising deposit deadlines. Incorrect documentation will require the candidate to wait until the next CAPD meeting (approximately once a month).
 
-- Complete and sign **`Formulario_06_propuesta_panel_evaluadores_externos.docx`**.
-- Complete **`Formulario_09_propuesta_tribunal_tesis.docx`**.
+6. Complete and sign **`Formulario_06_propuesta_panel_evaluadores_externos.docx`**.
+7. Complete **`Formulario_09_propuesta_tribunal_tesis.docx`**.
 
 ---
 
@@ -54,12 +56,12 @@ The candidate will work iteratively with the expert committee on the thesis docu
 > [UPM Doctoral Studies Website](https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado)
 
 - **Initiate the process in _Thesis_.**
-- Complete and submit **`Formulario_07_informe_idoneidad_evaluadores.docx`** (one per external reviewer and tribunal member, including substitutes). A minimum of **2** and a maximum of **3** external reviewers are required.
-- Complete and submit **`Formulario_08_informe_valoracion_evaluador_externo.docx`** (one per external reviewer).
-- If requesting a **videoconference defense**, complete and sign **`Formulario_10_solicitud_defensa_por_videoconferencia.docx`**.
-- For a **videoconference defense**, each tribunal member (including substitutes) must sign the acceptance form: **`Formulario_99_Acceptance_member_thesis_panel_defense_by_videoconference.docx`**.
-- If there is **more than one foreign tribunal member**, the director must complete and sign the funding commitment: **`Formulario_99_cobertura_de_gastos_de_segundo_extranjero_en_el_tribunal.docx`**.
-- If applying for an **Industrial Doctorate mention**, include a final report signed by the candidate, the company representative, and the supervisor(s). *(No template available.)*
+1. Complete and submit **`Formulario_07_informe_idoneidad_evaluadores.docx`** (one per external reviewer and tribunal member, including substitutes). A minimum of **2** and a maximum of **3** external reviewers are required.
+2. Complete and submit **`Formulario_08_informe_valoracion_evaluador_externo.docx`** (one per external reviewer).
+3. If requesting a **videoconference defense**, complete and sign **`Formulario_10_solicitud_defensa_por_videoconferencia.docx`**.
+4. For a **videoconference defense**, each tribunal member (including substitutes) must sign the acceptance form: **`Formulario_99_Acceptance_member_thesis_panel_defense_by_videoconference.docx`**.
+5. If there is **more than one foreign tribunal member**, the director must complete and sign the funding commitment: **`Formulario_99_cobertura_de_gastos_de_segundo_extranjero_en_el_tribunal.docx`**.
+6. If applying for an **Industrial Doctorate mention**, include a final report signed by the candidate, the company representative, and the supervisor(s). *(No template available.)*
 
 Once the deposit is approved, the doctoral candidate's deadline stops running.
 
@@ -72,10 +74,17 @@ After the thesis deposit is accepted, the thesis will be publicly available for 
 
 After this period, the defense can proceed. We recommend that **students and supervisors coordinate a defense date with the tribunal in advance** to avoid unnecessary delays.
 
-- To publicize the defense, the **candidate and supervisors** must complete and send the **defense poster** to the administrative secretariat of ETSIT at: `negociado.doctorado.etsit@upm.es`.  
+1. To publicize the defense, the **candidate and supervisors** must complete and send the **defense poster** to the administrative secretariat of ETSIT at: `negociado.doctorado.etsit@upm.es`.  
   If the defense is **online**, the public videoconference link will be provided. A poster template with the minimum required information is attached as **`1_cartel_lectura_tesis_plantilla_capdib.docx`** (note that there is no official format).
-- Before the defense, to **expedite post-defense steps**, the candidate must complete their **Teseo profile** on the Ministry's website.  
+2. Before the defense, to **expedite post-defense steps**, the candidate must complete their **Teseo profile** on the Ministry's website.  
   Refer to **`Teseo-procedimiento-de-tramitacion.pdf`** for the procedure. After completion, and following the defense and the opening of *Cum Laude* envelopes, the CAPD administrative secretary will record the final grade in Teseo.
+
+---
+
+## Important Contacts
+
+- **Doctoral Program in Biomedical Engineering:** `pd.ingbiomed@upm.es`
+- **Program Secretary, Josué Pagán Ortiz:** `j.pagan@upm.es`
 
 ---
 

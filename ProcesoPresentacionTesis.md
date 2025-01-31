@@ -1,0 +1,93 @@
+# Proceso de presentación de tesis
+
+---
+
+## Introducción
+
+**¡Hola!**
+
+Estás a punto de finalizar tu tesis y prepararte para la defensa—¡enhorabuena!
+
+El proceso previo a ese día conlleva cierta burocracia y suele durar entre **1.5 y 3 meses**. El calendario depende de las reuniones de **CAPDIB, CAD-TIC** y **EID**, que se reúnen una vez al mes (excepto en verano).
+
+El proceso se realiza parcialmente a través de *Thesis* y parcialmente mediante documentos digitales enviados por correo electrónico. Existen tres pasos principales:
+
+1. **Evaluación Previa**
+2. **Solicitud de Depósito**
+3. **Defensa**
+
+> **Importante:** Los documentos proporcionados están adaptados a nuestro Programa de Doctorado. Si encuentras otra información en línea, podría diferir ligeramente.
+
+Conserva las carpetas que te enviamos durante todo el proceso y envíalas con la estructura de directorios indicada para facilitar su gestión. Elimina los formularios que no sean necesarios en tu caso.
+
+Toda la información debe enviarse con copia a:
+
+- **Programa de Doctorado en Ingeniería Biomédica:** `pd.ingbiomed@upm.es`
+- **Secretario del programa, Josué Pagán Ortiz:** `j.pagan@upm.es`
+
+---
+
+## 1) Evaluación Previa
+
+1. **Inicia el proceso en _Thesis_.**
+2. Rellena la hoja de cálculo: **`IndiciosCalidad-ProgramaIB.xlsx`**.
+3. Rellena la hoja de actividades: **`Solicitud y documento de actividades formativas DIB.docx`**.
+4. Si solicitas confidencialidad en *Thesis*, completa y envía: **`Formulario_03_compromiso de confidencialidad.docx`**.
+5. Adjunta el borrador de tu tesis que se remitirán al comité de expertos.
+
+> Aunque en teoría las CAPD seleccionan a los evaluadores externos y el tribunal, en la práctica esto rara vez sucede. Tú y tus directores conocen mejor a los expertos en tu área, especialmente dada la diversidad de nuestro Programa de Doctorado. Por ello, **los doctorandos y sus directores** son responsables de identificar y contactar a los expertos y miembros del tribunal adecuados.
+
+Para agilizar el proceso y evitar problemas con los plazos, durante la **Evaluación Previa** se requiere que se aporte, de forma adelantada, la información correspondiente al **Paso 2: Solicitud de Depósito**.
+
+> **Nota:** Si no se envía esta información, la Evaluación Previa podría completarse con éxito, pero la Solicitud de **Depósito podría sufrir retrasos** de al menos un mes, comprometiendo las fechas de depósito. La documentación incorrecta obligará al candidato a esperar hasta la siguiente reunión de CAPD (aproximadamente mensual).
+
+6. Completa y firma **`Formulario_06_propuesta_panel_evaluadores_externos.docx`**.
+7. Completa **`Formulario_09_propuesta_tribunal_tesis.docx`**.
+
+---
+
+## 2) Solicitud de Depósito
+
+Una vez aprobada la **Evaluación Previa**, el doctorando procede con la solicitud de depósito. Si el comité de expertos y el tribunal están bien seleccionados, estos documentos pueden prepararse en paralelo.
+
+El candidato trabajará de forma iterativa con el comité de expertos en el documento de tesis hasta obtener la versión final.
+
+> **Recordatorio:** Revisa la normativa y utiliza la plantilla proporcionada por la UPM, disponible en:  
+> [Sitio web de Estudios de Doctorado UPM](https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado)
+
+1. **Inicia el proceso en _Thesis_.**
+2. Completa y envía **`Formulario_07_informe_idoneidad_evaluadores.docx`** (uno por cada evaluador externo y miembro del tribunal, incluyendo suplentes). Se requiere un mínimo de **2** y un máximo de **3** evaluadores externos.
+3. Completa y envía **`Formulario_08_informe_valoracion_evaluador_externo.docx`** (uno por cada evaluador externo).
+4. Si solicitas una **defensa por videoconferencia**, completa y firma **`Formulario_10_solicitud_defensa_por_videoconferencia.docx`**.
+5. Para una **defensa por videoconferencia**, cada miembro del tribunal (incluyendo suplentes) debe firmar el formulario de aceptación: **`Formulario_99_Acceptance_member_thesis_panel_defense_by_videoconference.docx`**.
+6. Si hay **más de un miembro extranjero en el tribunal**, el director debe completar y firmar el compromiso de financiación: **`Formulario_99_cobertura_de_gastos_de_segundo_extranjero_en_el_tribunal.docx`**.
+7. Si solicitas la mención de **Doctorado Industrial**, adjunta un informe final firmado por el candidato, el representante de la empresa y el/los director/es. *(No existe plantilla.)*
+
+Una vez aprobado el depósito, el tiempo límite del doctorando deja de correr.
+
+---
+
+## 3) Defensa
+
+Después de que se acepte el depósito de la tesis, esta se publicará durante **15 días** en:  
+[Depósitos de Tesis UPM](https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/Tesis/TesisDeposito)
+
+Transcurrido este período, se podrá proceder a la defensa. Recomendamos que **los estudiantes y sus directores coordinen una fecha de defensa con el tribunal de antemano** para evitar retrasos innecesarios.
+
+1. Para publicitar la defensa, el **candidato y sus directores** deben completar y enviar el **cartel de defensa** a la secretaría administrativa de ETSIT a: `negociado.doctorado.etsit@upm.es`.  
+  Si la defensa es **online**, se proporcionará el enlace público para la videoconferencia. Se adjunta una plantilla para el cartel (**`1_cartel_lectura_tesis_plantilla_capdib.docx`**), que contiene la información mínima requerida (aunque no es oficial).
+2. Antes de la defensa, y para **acelerar los pasos posteriores**, el candidato debe completar su perfil en **Teseo** en la web del Ministerio.  
+  Consulta **`Teseo-procedimiento-de-tramitacion.pdf`** para conocer el procedimiento. Una vez cumplimentado y tras la defensa y la apertura de sobres de *Cum Laude*, la secretaría administrativa de CAPD ingresará la calificación final en Teseo.
+
+---
+
+## Contactos Importantes
+
+- **Programa de Doctorado en Ingeniería Biomédica:** `pd.ingbiomed@upm.es`
+- **Secretario del programa, Josué Pagán Ortiz:** `j.pagan@upm.es`
+
+---
+
+**Importante:** Cuanto antes completes correctamente cada paso, más fluido será el proceso de presentación y defensa de tu tesis. Si tienes alguna pregunta, ¡no dudes en consultarnos!
+
+¡Buena suerte con tu defensa! 🎓🎉
