@@ -1,10 +1,10 @@
-# Welcome / Bienvenidos
+# Bienvenidos/ Welcome
 
-This wiki contains the Thesis Submission Process documentation.  
 Esta wiki contiene la documentación del Proceso de Presentación de Tesis.
+This wiki contains the Thesis Submission Process documentation.  
 
-Please choose your preferred language:  
 Por favor, selecciona tu idioma preferido:
+Please choose your preferred language:  
 
-- [English Version](ThesisSubmissionProcess_English)
 - [Versión en español](ProcesoPresentacionTesis)
+- [English Version](ThesisSubmissionProcess_English)
