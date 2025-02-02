@@ -1,4 +1,4 @@
-# Thesis Submission Process
+# Thesis submission process
 
 ---
 
@@ -31,7 +31,7 @@ All information should be sent with a copy to:
 
 1. **Initiate the process in [Thesis](https://www.upm.es/thesis/).**
 2. Complete the spreadsheet: **`IndiciosCalidad-ProgramaIB.xlsx`**.
-3. Complete the activity sheet: **`Solicitud y documento de actividades formativas DIB.docx`**.
+3. Complete the activity document: **`solicitud_y_documento_de_actividades_formativas_DIB.docx`** and attach the corresponding justification documents.
 4. If requesting confidentiality in *Thesis*, complete and submit: **`Formulario_03_compromiso de confidencialidad.docx`**.
 5. **Attach the draft of your thesis**. It has to be the same version you will send to the expert committee.
 
@@ -61,9 +61,11 @@ The candidate will work iteratively with the expert committee on the thesis docu
 2. Complete and submit: **`Formulario_07_informe_idoneidad_evaluadores.docx`**. **One per external reviewer and tribunal member, including substitutes**. A **minimum of 2** and a maximum of 3 external reviewers are required.
 3. Complete and submit: **`Formulario_08_informe_valoracion_evaluador_externo.docx`** (one per external reviewer).
 4. If requesting a **videoconference defense**, complete and sign **`Formulario_10_solicitud_defensa_por_videoconferencia.docx`**.
-5. For a **videoconference defense**, each tribunal member (including substitutes) must sign the acceptance form: **`Formulario_99_Acceptance_member_thesis_panel_defense_by_videoconference.docx`**.
-6. If there is **more than one foreign tribunal member**, the director must complete and sign the funding commitment: **`Formulario_99_cobertura_de_gastos_de_segundo_extranjero_en_el_tribunal.docx`**.
-7. If applying for an **Industrial Doctorate mention**, include a **final report** signed by the candidate, the company representative, and the supervisor(s). *(No template available.)*
+5. Attach the **final version of the thesis**.
+6. Attach the response document to the **experts**. *(No template available.)*
+7. For a **videoconference defense**, each tribunal member (including substitutes) must sign the acceptance form: **`Formulario_99_Acceptance_member_thesis_panel_defense_by_videoconference.docx`**.
+8. If there is **more than one foreign tribunal member**, the director must complete and sign the funding commitment: **`Formulario_99_cobertura_de_gastos_de_segundo_extranjero_en_el_tribunal.docx`**.
+9. If applying for an **Industrial Doctorate mention**, include a **final report** signed by the candidate, the company representative, and the supervisor(s). *(No template available.)*
 
 Once the deposit is approved, the doctoral candidate's deadline stops running.
 
@@ -76,9 +78,14 @@ After the thesis deposit is accepted, the thesis will be publicly available for 
 
 After this period, the defense can proceed. We recommend that **students and supervisors coordinate a defense date with the tribunal in advance** to avoid unnecessary delays.
 
-1. To publicize the defense, the **candidate and supervisors** must complete and send the **defense poster** to the administrative secretariat of ETSIT at: `negociado.doctorado.etsit@upm.es`.  
+1. The doctoral candidate must send to the tribunal:
+    - **Thesis draft**.
+    - **Response document to the experts**.
+    - **Final thesis**.
+    - **Document of activities**: **`solicitud_y_documento_de_actividades_formativas_DIB.docx`**. According to the regulations, despite it does for
+2. To publicize the defense, the **candidate and supervisors** must complete and send the **defense poster** to the administrative secretariat of ETSIT at: `negociado.doctorado.etsit@upm.es`.  
   If the defense is **online**, the public videoconference link will be provided. A poster template with the minimum required information is attached as **`1_cartel_lectura_tesis_plantilla_capdib.docx`** (note that there is no official format).
-2. Before the defense, to **expedite post-defense steps**, the candidate must complete their **Teseo profile** on the Ministry's website.  
+1. Before the defense, to **expedite post-defense steps**, the candidate must complete their **Teseo profile** on the Ministry's website.  
   Refer to **`Teseo-procedimiento-de-tramitacion.pdf`** for the procedure. After completion, and following the defense and the opening of *Cum Laude* envelopes, the CAPD administrative secretary will record the final grade in Teseo.
 
 ---

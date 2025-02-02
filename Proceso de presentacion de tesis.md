@@ -31,7 +31,7 @@ Toda la información debe enviarse con copia a:
 
 1. **Inicia el proceso en [Thesis](https://www.upm.es/thesis/).**
 2. Rellena la hoja de cálculo: **`IndiciosCalidad-ProgramaIB.xlsx`**.
-3. Rellena la hoja de actividades: **`Solicitud y documento de actividades formativas DIB.docx`**.
+3. Rellena el documento de actividades: **`solicitud_y_documento_de_actividades_formativas_DIB.docx`** y adjunta los justificantes correspondientes.
 4. Si solicitas confidencialidad en *Thesis*, completa y envía: **`Formulario_03_compromiso de confidencialidad.docx`**.
 5. **Adjunta el borrador de tu tesis**. Ha de ser la misma versión que enviarás al comité de expertos.
 
@@ -60,9 +60,11 @@ El candidato trabajará de forma iterativa con el comité de expertos en el docu
 2. Completa y envía: **`Formulario_07_informe_idoneidad_evaluadores.docx`**. Ha de haber **uno por cada evaluador externo y miembro del tribunal, incluyendo suplentes**. Se requiere un **mínimo de 2** y un máximo de 3 evaluadores externos.
 3. Completa y envía: **`Formulario_08_informe_valoracion_evaluador_externo.docx`**. Uno por cada evaluador externo.
 4. Si solicitas una **defensa por videoconferencia**, completa y firma: **`Formulario_10_solicitud_defensa_por_videoconferencia.docx`**.
-5. Para una **defensa por videoconferencia**, cada miembro del tribunal (incluyendo suplentes) debe firmar el formulario de aceptación: **`Formulario_99_Acceptance_member_thesis_panel_defense_by_videoconference.docx`**.
-6. Si hay **más de un miembro extranjero en el tribunal**, el director debe completar y firmar el compromiso de financiación: **`Formulario_99_cobertura_de_gastos_de_segundo_extranjero_en_el_tribunal.docx`**. 
-7. Si solicitas la mención de **Doctorado Industrial**, **adjunta un informe final** firmado por el candidato, el representante de la empresa y el/los director/es. *(No existe plantilla.)*
+5. Adjunta la **versión final de la tesis**.
+6. Adjunta el documento de respuesta a los  los **expertos**. *(No existe plantilla.)*
+7. Para una **defensa por videoconferencia**, cada miembro del tribunal (incluyendo suplentes) debe firmar el formulario de aceptación: **`Formulario_99_Acceptance_member_thesis_panel_defense_by_videoconference.docx`**.
+8. Si hay **más de un miembro extranjero en el tribunal**, el director debe completar y firmar el compromiso de financiación: **`Formulario_99_cobertura_de_gastos_de_segundo_extranjero_en_el_tribunal.docx`**. 
+9. Si solicitas la mención de **Doctorado Industrial**, **adjunta un informe final** firmado por el candidato, el representante de la empresa y el/los director/es. *(No existe plantilla.)*
 
 Una vez aprobado el depósito, el tiempo límite del doctorando deja de correr.
 
@@ -75,9 +77,14 @@ Después de que se acepte el depósito de la tesis, esta se publicará durante *
 
 Transcurrido este período, se podrá proceder a la defensa. Recomendamos que **los estudiantes y sus directores que coordinen una fecha de defensa con el tribunal de antemano** para evitar retrasos innecesarios.
 
-1. Para publicitar la defensa, el **candidato y sus directores** deben completar y enviar el **cartel de defensa** a la secretaría administrativa de la ETSIT a: `negociado.doctorado.etsit@upm.es`.  
+1. El doctorando debe enviar al tribunal:
+    - **Borrador de la tesis**.
+    - **Documento de respuesta a los expertos**.
+    - **Tesis final**.
+    - **Documento de actividades formativas**: **`solicitud_y_documento_de_actividades_formativas_DIB.docx`**. Según normativa, no supone un criterio de evaluación, pero complementa la información sobre la formación del doctorando.
+2. Para publicitar la defensa, el **candidato y sus directores** deben completar y enviar el **cartel de defensa** a la secretaría administrativa de la ETSIT a: `negociado.doctorado.etsit@upm.es`.  
   Si la defensa es **online**, se proporcionará el enlace público para la videoconferencia. Se adjunta una plantilla para el cartel (**`1_cartel_lectura_tesis_plantilla_capdib.docx`**) que contiene la información mínima requerida (aunque no existe plantilla oficial).
-2. Antes de la defensa, y para **acelerar los pasos posteriores**, el candidato debe completar su perfil en **Teseo** en la web del Ministerio.  
+3. Antes de la defensa, y para **acelerar los pasos posteriores**, el candidato debe completar su perfil en **Teseo** en la web del Ministerio.  
   Consulta **`Teseo-procedimiento-de-tramitacion.pdf`** para conocer el procedimiento. Una vez cumplimentado y tras la defensa y la apertura de sobres de *Cum Laude*, la secretaría administrativa de la CAPD introducirá la calificación final en Teseo.
 
 ---
