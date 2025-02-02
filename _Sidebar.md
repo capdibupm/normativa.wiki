@@ -2,5 +2,5 @@
 
 ## Contenidos/ Contents
 - [Home](Home)
-- [English Version](ThesisSubmissionProcess_English)
-- [Versión en español](ProcesoPresentacionTesis)
+- [Versión en español](Proceso de presentación de tesis)
+- [English Version](Thesis submission process)
