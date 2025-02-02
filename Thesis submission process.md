@@ -83,7 +83,7 @@ After this period, the defense can proceed. We recommend that **students and sup
     - **Thesis draft**.
     - **Response document to the experts**.
     - **Final thesis**.
-    - **Document of activities**: **`solicitud_y_documento_de_actividades_formativas_DIB.docx`**. According to the regulations, despite it does for
+    - **Document of activities**: **`solicitud_y_documento_de_actividades_formativas_DIB.docx`**. According to the regulations, despite it does not count for the final grade, it completes the documentation on the candidate's training.
 2. To publicize the defense, the **candidate and supervisors** must complete and send the **defense poster** to the administrative secretariat of ETSIT at: `negociado.doctorado.etsit@upm.es`.  
   If the defense is **online**, the public videoconference link will be provided. A poster template with the minimum required information is attached as **`1_cartel_lectura_tesis_plantilla_capdib.docx`** (note that there is no official format).
 1. Before the defense, to **expedite post-defense steps**, the candidate must complete their **Teseo profile** on the Ministry's website.  
