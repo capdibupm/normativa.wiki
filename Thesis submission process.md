@@ -58,14 +58,15 @@ The candidate will work iteratively with the expert committee on the thesis docu
 > [UPM Doctoral Studies Website](https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado)
 
 1. **Initiate the process in [Thesis](https://www.upm.es/thesis/).**
-2. Complete and submit: **`Formulario_07_informe_idoneidad_evaluadores.docx`**. **One per external reviewer and tribunal member, including substitutes**. A **minimum of 2** and a maximum of 3 external reviewers are required.
-3. Complete and submit: **`Formulario_08_informe_valoracion_evaluador_externo.docx`** (one per external reviewer).
-4. If requesting a **videoconference defense**, complete and sign **`Formulario_10_solicitud_defensa_por_videoconferencia.docx`**.
-5. Attach the **final version of the thesis**.
-6. Attach the response document to the **experts**. *(No template available.)*
-7. For a **videoconference defense**, each tribunal member (including substitutes) must sign the acceptance form: **`Formulario_99_Acceptance_member_thesis_panel_defense_by_videoconference.docx`**.
-8. If there is **more than one foreign tribunal member**, the director must complete and sign the funding commitment: **`Formulario_99_cobertura_de_gastos_de_segundo_extranjero_en_el_tribunal.docx`**.
-9. If applying for an **Industrial Doctorate mention**, include a **final report** signed by the candidate, the company representative, and the supervisor(s). *(No template available.)*
+2. Complete, sign, and submit: **`Formulario_05_declaracion_autoria.docx`**.
+3. Complete and submit: **`Formulario_07_informe_idoneidad_evaluadores.docx`**. **One per external reviewer and tribunal member, including substitutes**. A **minimum of 2** and a maximum of 3 external reviewers are required.
+4. Complete and submit: **`Formulario_08_informe_valoracion_evaluador_externo.docx`** (one per external reviewer).
+5. If requesting a **videoconference defense**, complete and sign **`Formulario_10_solicitud_defensa_por_videoconferencia.docx`**.
+6. Attach the **final version of the thesis**.
+7. Attach the response document to the **experts**. *(No template available.)*
+8. For a **videoconference defense**, each tribunal member (including substitutes) must sign the acceptance form: **`Formulario_99_Acceptance_member_thesis_panel_defense_by_videoconference.docx`**.
+9. If there is **more than one foreign tribunal member**, the director must complete and sign the funding commitment: **`Formulario_99_cobertura_de_gastos_de_segundo_extranjero_en_el_tribunal.docx`**.
+10. If applying for an **Industrial Doctorate mention**, include a **final report** signed by the candidate, the company representative, and the supervisor(s). *(No template available.)*
 
 Once the deposit is approved, the doctoral candidate's deadline stops running.
 

@@ -42,6 +42,7 @@ Para agilizar el proceso y evitar problemas con los plazos, durante la **Evaluac
 > **Nota:** Si no se envía esta información, la Evaluación Previa podría completarse con éxito, pero la Solicitud de **Depósito podría sufrir retrasos** de al menos un mes, comprometiendo las fechas de depósito. La documentación incorrecta obligará al candidato a esperar a que se celebre la siguiente reunión de la CAPD (aproximadamente mensual).
 
 Por tanto, durante la **Evaluación Previa** también se debe completar:
+
 6. Completa y firma: **`Formulario_06_propuesta_panel_evaluadores_externos.docx`**.
 7. Completa **¡sin firmar!**: **`Formulario_09_propuesta_tribunal_tesis.docx`**.
 
@@ -57,14 +58,15 @@ El candidato trabajará de forma iterativa con el comité de expertos en el docu
 > [Sitio web de Estudios de Doctorado UPM](https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado)
 
 1. **Inicia el proceso en [Thesis](https://www.upm.es/thesis/).**
-2. Completa y envía: **`Formulario_07_informe_idoneidad_evaluadores.docx`**. Ha de haber **uno por cada evaluador externo y miembro del tribunal, incluyendo suplentes**. Se requiere un **mínimo de 2** y un máximo de 3 evaluadores externos.
-3. Completa y envía: **`Formulario_08_informe_valoracion_evaluador_externo.docx`**. Uno por cada evaluador externo.
-4. Si solicitas una **defensa por videoconferencia**, completa y firma: **`Formulario_10_solicitud_defensa_por_videoconferencia.docx`**.
-5. Adjunta la **versión final de la tesis**.
-6. Adjunta el documento de respuesta a los  los **expertos**. *(No existe plantilla.)*
-7. Para una **defensa por videoconferencia**, cada miembro del tribunal (incluyendo suplentes) debe firmar el formulario de aceptación: **`Formulario_99_Acceptance_member_thesis_panel_defense_by_videoconference.docx`**.
-8. Si hay **más de un miembro extranjero en el tribunal**, el director debe completar y firmar el compromiso de financiación: **`Formulario_99_cobertura_de_gastos_de_segundo_extranjero_en_el_tribunal.docx`**. 
-9. Si solicitas la mención de **Doctorado Industrial**, **adjunta un informe final** firmado por el candidato, el representante de la empresa y el/los director/es. *(No existe plantilla.)*
+2. Completa, firma y envía: **`Formulario_05_declaracion_autoria.docx`**.
+3. Completa y envía: **`Formulario_07_informe_idoneidad_evaluadores.docx`**. Ha de haber **uno por cada evaluador externo y miembro del tribunal, incluyendo suplentes**. Se requiere un **mínimo de 2** y un máximo de 3 evaluadores externos.
+4. Completa y envía: **`Formulario_08_informe_valoracion_evaluador_externo.docx`**. Uno por cada evaluador externo.
+5. Si solicitas una **defensa por videoconferencia**, completa y firma: **`Formulario_10_solicitud_defensa_por_videoconferencia.docx`**.
+6. Adjunta la **versión final de la tesis**.
+7. Adjunta el documento de respuesta a los  los **expertos**. *(No existe plantilla.)*
+8. Para una **defensa por videoconferencia**, cada miembro del tribunal (incluyendo suplentes) debe firmar el formulario de aceptación: **`Formulario_99_Acceptance_member_thesis_panel_defense_by_videoconference.docx`**.
+9. Si hay **más de un miembro extranjero en el tribunal**, el director debe completar y firmar el compromiso de financiación: **`Formulario_99_cobertura_de_gastos_de_segundo_extranjero_en_el_tribunal.docx`**. 
+10. Si solicitas la mención de **Doctorado Industrial**, **adjunta un informe final** firmado por el candidato, el representante de la empresa y el/los director/es. *(No existe plantilla.)*
 
 Una vez aprobado el depósito, el tiempo límite del doctorando deja de correr.
 
