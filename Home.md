@@ -6,5 +6,5 @@ This wiki contains the Thesis Submission Process documentation.
 Por favor, selecciona tu idioma preferido:
 Please choose your preferred language:  
 
-- [Versión en español](Proceso de presentación de tesis)
-- [English Version](Thesis submission process)
+- [Versión en español](https://github.com/capdibupm/normativa/wiki/Proceso-de-presentacion-de-tesis)
+- [English Version](https://github.com/capdibupm/normativa/wiki/Thesis-submission-process)
