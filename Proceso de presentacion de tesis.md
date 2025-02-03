@@ -26,8 +26,9 @@ Toda la información debe enviarse con copia a:
 - **Programa de Doctorado en Ingeniería Biomédica:** `pd.ingbiomed@upm.es`
 - **Secretario del programa, Josué Pagán Ortiz:** `j.pagan@upm.es`
 
-> **Warning!**
-> Los miembros del tribunal y expertos externos deben usar firma electrónica siempre que sea posible. Es obligatoria para los residentes en España y para aquellos extranjeros que dispongan de ella. En caso de que un residente en el extranjero no cuente con firma electrónica, se aceptará provisionalmente una firma digital no certificada (por ejemplo, escaneada o mediante Adobe Reader). Debido al elevado número de expertos extranjeros sin firma electrónica, esta medida se mantendrá hasta que la UPM implemente un sistema alternativo para ellos.
+<div style="border: 2px solid red; background-color: #f8d7da; padding: 10px; border-radius: 5px;">
+  <strong>¡Atención!</strong> Los miembros del tribunal y expertos externos deben usar firma electrónica siempre que sea posible. Es obligatoria para los residentes en España y para aquellos extranjeros que dispongan de ella. En caso de que un residente en el extranjero no cuente con firma electrónica, se aceptará provisionalmente una firma digital no certificada (por ejemplo, escaneada o mediante Adobe Reader). Debido al elevado número de expertos extranjeros sin firma electrónica, esta medida se mantendrá hasta que la UPM implemente un sistema alternativo para ellos.</strong>.
+</div>
 
 ---
 

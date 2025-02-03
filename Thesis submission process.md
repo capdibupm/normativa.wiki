@@ -16,8 +16,7 @@ The process is carried out partly through [**Thesis**](https://www.upm.es/thesis
 2. **Deposit Request**
 3. **Defense**
 
-> **Note:** 
-> The documents provided are tailored to our Doctoral Program. If you find other information online, it may differ slightly.
+> **Important:** The documents provided are tailored to our Doctoral Program. If you find other information online, it may differ slightly.
 
 Please keep the folders we provide for the entire process and submit them with the directory structure specified to facilitate management. Remove any forms that do not apply to your case. The folder with the forms is located at: [**`docs`**](https://github.com/capdibupm/normativa).
 
@@ -26,8 +25,9 @@ All information should be sent with a copy to:
 - **Doctoral Program in Biomedical Engineering:** `pd.ingbiomed@upm.es`
 - **Program Secretary, Josué Pagán Ortiz:** `j.pagan@upm.es`
 
-> **Warning!**
-> Both the panel proposal and the suitability reports must be electronically signed whenever possible. This is mandatory for residents in Spain and for foreign residents who have an electronic signature. For those abroad without one, a provisional non-certified digital signature (e.g., scanned or via Adobe Reader) is acceptable. Given the high number of foreign experts lacking an electronic signature, this measure will remain in effect until UPM implements an alternative system.
+<div style="border: 2px solid red; background-color: #f8d7da; padding: 10px; border-radius: 5px;">
+  <strong>Warning!</strong> Both the panel proposal and the suitability reports must be electronically signed whenever possible. This is mandatory for residents in Spain and for foreign residents who have an electronic signature. For those abroad without one, a provisional non-certified digital signature (e.g., scanned or via Adobe Reader) is acceptable. Given the high number of foreign experts lacking an electronic signature, this measure will remain in effect until UPM implements an alternative system.</strong>.
+</div>
 
 ---
 
