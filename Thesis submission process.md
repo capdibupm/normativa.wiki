@@ -25,12 +25,16 @@ All information should be sent with a copy to:
 - **Doctoral Program in Biomedical Engineering:** `pd.ingbiomed@upm.es`
 - **Program Secretary, Josué Pagán Ortiz:** `j.pagan@upm.es`
 
+<div style="border: 2px solid red; background-color: #f8d7da; padding: 10px; border-radius: 5px;">
+  <strong>Warning!</strong> Both the panel proposal and the suitability reports must be electronically signed whenever possible. This is mandatory for residents in Spain and for foreign residents who have an electronic signature. For those abroad without one, a provisional non-certified digital signature (e.g., scanned or via Adobe Reader) is acceptable. Given the high number of foreign experts lacking an electronic signature, this measure will remain in effect until UPM implements an alternative system.</strong>.
+</div>
+
 ---
 
 ## 1) Preliminary Evaluation
 
 1. **Initiate the process in [Thesis](https://www.upm.es/thesis/).**
-2. Complete the spreadsheet: **`IndiciosCalidad-ProgramaIB.xlsx`**.
+2. Complete the spreadsheet: **`indicios_calidad_programa_DIB.xlsx`**.
 3. Complete the activity document: **`solicitud_y_documento_de_actividades_formativas_DIB.docx`** and attach the corresponding justification documents.
 4. If requesting confidentiality in *Thesis*, complete and submit: **`Formulario_03_compromiso de confidencialidad.docx`**.
 5. **Attach the draft of your thesis**. It has to be the same version you will send to the expert committee.

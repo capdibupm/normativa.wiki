@@ -25,12 +25,16 @@ Toda la información debe enviarse con copia a:
 - **Programa de Doctorado en Ingeniería Biomédica:** `pd.ingbiomed@upm.es`
 - **Secretario del programa, Josué Pagán Ortiz:** `j.pagan@upm.es`
 
+<div style="border: 2px solid red; background-color: #f8d7da; padding: 10px; border-radius: 5px;">
+  <strong>¡Atención!</strong> Los miembros del tribunal y expertos externos deben llevar firma electrónica siempre que sea posible. Es obligatoria para los residentes en España y para aquellos extranjeros que dispongan de ella. En caso de que un residente en el extranjero no cuente con firma electrónica, se aceptará provisionalmente una firma digital no certificada (por ejemplo, escaneada o mediante Adobe Reader). Debido al elevado número de expertos extranjeros sin firma electrónica, esta medida se mantendrá hasta que la UPM implemente   un sistema alternativo para ellos.</strong>.
+</div>
+
 ---
 
 ## 1) Evaluación Previa
 
 1. **Inicia el proceso en [Thesis](https://www.upm.es/thesis/).**
-2. Rellena la hoja de cálculo: **`IndiciosCalidad-ProgramaIB.xlsx`**.
+2. Rellena la hoja de cálculo: **`indicios_calidad_programa_DIB.xlsx`**.
 3. Rellena el documento de actividades: **`solicitud_y_documento_de_actividades_formativas_DIB.docx`** y adjunta los justificantes correspondientes.
 4. Si solicitas confidencialidad en *Thesis*, completa y envía: **`Formulario_03_compromiso de confidencialidad.docx`**.
 5. **Adjunta el borrador de tu tesis**. Ha de ser la misma versión que enviarás al comité de expertos.
