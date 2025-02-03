@@ -25,9 +25,7 @@ All information should be sent with a copy to:
 - **Doctoral Program in Biomedical Engineering:** `pd.ingbiomed@upm.es`
 - **Program Secretary, Josué Pagán Ortiz:** `j.pagan@upm.es`
 
-<div style="border: 2px solid red; background-color: #f8d7da; padding: 10px; border-radius: 5px;">
-  <strong>Warning!</strong> Both the panel proposal and the suitability reports must be electronically signed whenever possible. This is mandatory for residents in Spain and for foreign residents who have an electronic signature. For those abroad without one, a provisional non-certified digital signature (e.g., scanned or via Adobe Reader) is acceptable. Given the high number of foreign experts lacking an electronic signature, this measure will remain in effect until UPM implements an alternative system.</strong>.
-</div>
+> **Warning!:** Both the panel proposal and the suitability reports must be electronically signed whenever possible. This is mandatory for residents in Spain and for foreign residents who have an electronic signature. For those abroad without one, a provisional non-certified digital signature (e.g., scanned or via Adobe Reader) is acceptable. Given the high number of foreign experts lacking an electronic signature, this measure will remain in effect until UPM implements an alternative system.
 
 ---
 

@@ -16,8 +16,7 @@ El proceso se realiza parcialmente a través de [**Thesis**](https://www.upm.es/
 2. **Solicitud de Depósito**
 3. **Defensa**
 
-> **Note:**
-> Los documentos proporcionados están adaptados a nuestro Programa de Doctorado. Si encuentras otra información online, podría diferir ligeramente a la aquí presentada.
+> **Importante:** Los documentos proporcionados están adaptados a nuestro Programa de Doctorado. Si encuentras otra información online, podría diferir ligeramente a la aquí presentada.
 
 Conserva las carpetas que te con los formularios durante todo el proceso y envíalas con la estructura de directorios facilitada para que su gestión sea más ordenada. Elimina los formularios que no sean necesarios en tu caso. La carpeta con los formularios está en: [**`docs`**](https://github.com/capdibupm/normativa).
 
@@ -26,9 +25,7 @@ Toda la información debe enviarse con copia a:
 - **Programa de Doctorado en Ingeniería Biomédica:** `pd.ingbiomed@upm.es`
 - **Secretario del programa, Josué Pagán Ortiz:** `j.pagan@upm.es`
 
-<div style="border: 2px solid red; background-color: #f8d7da; padding: 10px; border-radius: 5px;">
-  <strong>¡Atención!</strong> Los miembros del tribunal y expertos externos deben usar firma electrónica siempre que sea posible. Es obligatoria para los residentes en España y para aquellos extranjeros que dispongan de ella. En caso de que un residente en el extranjero no cuente con firma electrónica, se aceptará provisionalmente una firma digital no certificada (por ejemplo, escaneada o mediante Adobe Reader). Debido al elevado número de expertos extranjeros sin firma electrónica, esta medida se mantendrá hasta que la UPM implemente un sistema alternativo para ellos.</strong>.
-</div>
+> **¡Atención!** Los miembros del tribunal y expertos externos deben usar firma electrónica siempre que sea posible. Es obligatoria para los residentes en España y para aquellos extranjeros que dispongan de ella. En caso de que un residente en el extranjero no cuente con firma electrónica, se aceptará provisionalmente una firma digital no certificada (por ejemplo, escaneada o mediante Adobe Reader). Debido al elevado número de expertos extranjeros sin firma electrónica, esta medida se mantendrá hasta que la UPM implemente un sistema alternativo para ellos.
 
 ---
 
