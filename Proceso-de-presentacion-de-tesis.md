@@ -19,7 +19,7 @@ El proceso se realiza parcialmente a través de [**Thesis**](https://www.upm.es/
 
 > **Importante:** Los documentos proporcionados están adaptados a nuestro Programa de Doctorado. Si encuentras otra información online, podría diferir ligeramente a la aquí presentada.
 
-Conserva las carpetas que te con los formularios durante todo el proceso y envíalas con la estructura de directorios facilitada para que su gestión sea más ordenada. Elimina los formularios que no sean necesarios en tu caso. La carpeta con los formularios está en: [**`docs_defense`**](https://github.com/capdibupm/normativa).
+Conserva las carpetas que te con los formularios durante todo el proceso y envíalas con la estructura de directorios facilitada para que su gestión sea más ordenada. Elimina los formularios que no sean necesarios en tu caso. La carpeta con los formularios está en: [**`docs_defense.zip`**](https://github.com/capdibupm/normativa).
 
 Toda la información debe enviarse con copia a:
 

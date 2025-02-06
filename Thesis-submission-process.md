@@ -19,7 +19,7 @@ The process is carried out partly through [**Thesis**](https://www.upm.es/thesis
 
 > **Important:** The documents provided are tailored to our Doctoral Program. If you find other information online, it may differ slightly.
 
-Please keep the folders we provide for the entire process and submit them with the directory structure specified to facilitate management. Remove any forms that do not apply to your case. The folder with the forms is located at: [**`docs_defense`**](https://github.com/capdibupm/normativa).
+Please keep the folders we provide for the entire process and submit them with the directory structure specified to facilitate management. Remove any forms that do not apply to your case. The folder with the forms is located at: [**`docs_defense.zip`**](https://github.com/capdibupm/normativa).
 
 All information should be sent with a copy to:
 

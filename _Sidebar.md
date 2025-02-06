@@ -1,6 +1,4 @@
-# Proceso de Presentación de Tesis Wiki/ Thesis Submission Process Wiki
-
-## Contenidos/ Contents
+# Procesos de tesis/ Thesis procedures
 
 - [Home](Home)
 - [Procesos en español](https://github.com/capdibupm/normativa/wiki/Procesos-CAPDIB)
