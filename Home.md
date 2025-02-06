@@ -1,10 +1,12 @@
 # Bienvenidos/ Welcome
 
-Esta wiki contiene la documentación del Proceso de Presentación de Tesis.
-This wiki contains the Thesis Submission Process documentation.  
+---
+*Fecha de última actualización: 2025-02-06*
 
-Por favor, selecciona tu idioma preferido:
-Please choose your preferred language:  
+Esta Wiki contiene información y enlaces a los principales documentos de interés para los doctorandos del Programa de Doctorado en Ingeniería Biomédica de la Universidad Politécnica de Madrid.
 
-- [Versión en español](https://github.com/capdibupm/normativa/wiki/Proceso-de-presentacion-de-tesis)
-- [English Version](https://github.com/capdibupm/normativa/wiki/Thesis-submission-process)
+:es: [Ir a la versión en español](https://github.com/capdibupm/normativa/wiki/Procesos-CAPDIB)
+
+*This Wiki contains information and links to the main documents of interest for the doctoral students of the Biomedical Engineering Doctoral Program at the Universidad Politécnica de Madrid.*
+
+:uk: [Go to the English version](https://github.com/capdibupm/normativa/wiki/Thesis-procedures-CAPDIB)
