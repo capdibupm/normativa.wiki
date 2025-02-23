@@ -1,7 +1,7 @@
 # Thesis submission process
 
 ---
-*Date of last update: 2025-02-06*
+*Date of last update: 2025-02-23*
 
 ## Introduction
 
@@ -9,9 +9,9 @@
 
 You are nearing the completion of your thesis and preparing for your defense. Congratulations!
 
-The process leading up to that day involves some bureaucracy and typically takes between **1.5 to 3 months**. The timeline depends on the meeting schedules of **CAPDIB, CAD-TIC,** and **EID**, which convene once a month (except during summer).
+The process leading up to that day involves some bureaucracy and typically takes between **1.5 to 3 months**. The timeline depends on the meeting schedules of **CAPDIB, CAD-TIC,** and **EID**, which convene once a month (except during summer). You can check the meeting dates on the [ETSIT website](https://www.etsit.upm.es/estudios/doctorado/comite-area-doctoral-tic-comision-doctorado-eid-upm.html).
 
-The process is carried out partly through [**Thesis**](https://www.upm.es/thesis/) and partly via digital documents sent by email. There are three main steps:
+The processes are carried out partly through [**Thesis**](https://www.upm.es/thesis/) and partly via digital documents sent by email. There are three main steps:
 
 1. **Preliminary Evaluation**
 2. **Deposit Request**
@@ -19,14 +19,14 @@ The process is carried out partly through [**Thesis**](https://www.upm.es/thesis
 
 > **Important:** The documents provided are tailored to our Doctoral Program. If you find other information online, it may differ slightly.
 
-Please keep the folders we provide for the entire process and submit them with the directory structure specified to facilitate management. Remove any forms that do not apply to your case. The folder with the forms is located at: [**`docs_defense.zip`**](https://github.com/capdibupm/normativa).
+Please keep the folders we provide for the entire process and submit them with the directory structure and names specified to facilitate management. Remove any forms that do not apply to your case. The folder with the forms is located at: [**`docs_defense.zip`**](https://github.com/capdibupm/normativa). **Read the README.txt files in each folder for more information.**
 
 All information should be sent with a copy to:
 
 - **Doctoral Program in Biomedical Engineering:** `pd.ingbiomed@upm.es`
 - **Program Secretary, Josué Pagán Ortiz:** `j.pagan@upm.es`
 
-> **Warning!:** Both the panel proposal and the suitability reports must be electronically signed whenever possible. This is mandatory for residents in Spain and for foreign residents who have an electronic signature. For those abroad without one, a provisional non-certified digital signature (e.g., scanned or via Adobe Reader) is acceptable. Given the high number of foreign experts lacking an electronic signature, this measure will remain in effect until UPM implements an alternative system.
+> **Warning!** Both the panel proposal and the suitability reports must be electronically signed whenever possible. This is mandatory for residents in Spain and for foreign residents who have an electronic signature. For those abroad without one, a provisional non-certified digital signature (e.g., scanned or via Adobe Reader) is acceptable. Given the high number of foreign experts lacking an electronic signature, this measure will remain in effect until UPM implements an alternative system.
 
 ---
 
@@ -35,19 +35,21 @@ All information should be sent with a copy to:
 1. **Initiate the process in [Thesis](https://www.upm.es/thesis/).**
 2. Complete the spreadsheet: **`indicios_calidad_programa_DIB.xlsx`**.
 3. Complete the activity document: **`solicitud_y_documento_de_actividades_formativas_DIB.docx`** and attach the corresponding justification documents.
-4. If requesting confidentiality in *Thesis*, complete and submit: **`Formulario_03_compromiso de confidencialidad.docx`**.
+4. If requesting confidentiality in *Thesis*, complete and submit: **`Formulario_03_compromiso de confidencialidad.docx`**. If not, delete the `2_confidencialidad` folder.
 5. **Attach the draft of your thesis**. It has to be the same version you will send to the expert committee.
+6. If applying for a **Doctorado Industrial mention**, **attach a final report** signed by the candidate, the company representative, and the director(s). *(No template available.)* If not, delete the `3_justificacion_doctorado_industrial` folder.
 
 > Although in theory CAPDs select the external reviewers and tribunal, in practice this does not occurr. You and your supervisors know the experts in your field best, especially given the diversity within our Doctoral Program. **Doctoral candidates and their supervisors are responsible for identifying and contacting suitable experts and tribunal members**.
 
 To streamline the process and avoid deadline issues, during **Preliminary Evaluation** please also provide, in advance, the information required for **Step 2: Deposit Request**.
 
-> **Note:** If this information is not submitted, the Preliminary Evaluation may succeed, but **the Deposit Request might be delayed** by at least one month, potentially compromising deposit deadlines. Incorrect documentation will require the candidate to wait until the next CAPD meeting (approximately once a month).
+> **Note:** If this information is not submitted, the Preliminary Evaluation may succeed, but **the Deposit Request might be delayed** by at least one month, potentially compromising deposit deadlines. Incorrect documentation after the Deposit Request will require the candidate to wait until the next CAPD meeting (approximately once a month). Correct documentation does NOT expedite the process -as the Thesis platform and EID determine the timelines- but it does prevent delays if incorrect.
 
 Therefore, during **Preliminary Evaluation**, you must also:
 
-6. Complete and sign: **`Formulario_06_propuesta_panel_evaluadores_externos.docx`**.
-7. Complete **without signing!**: **`Formulario_09_propuesta_tribunal_tesis.docx`**.
+7. Complete and sign: **`Formulario_06_propuesta_panel_evaluadores_externos.docx`**.
+8. **If applying for an international mention**, complete and submit **`Formulario_07_informe_idoneidad_evaluador_internacional.docx`**. **One document per international reviewer**. If not, delete the `Formulario_07` folder from the `1_formularios_evaluacion_previa` folder.
+9. Complete **without signing!**: **`Formulario_09_propuesta_tribunal_tesis.docx`**.
 
 ---
 
@@ -62,16 +64,15 @@ The candidate will work iteratively with the expert committee on the thesis docu
 
 1. **Initiate the process in [Thesis](https://www.upm.es/thesis/).**
 2. Complete, sign, and submit: **`Formulario_05_declaracion_autoria.docx`**.
-3. Complete and submit: **`Formulario_07_informe_idoneidad_evaluadores.docx`**. **One per external reviewer and tribunal member, including substitutes**. A **minimum of 2** and a maximum of 3 external reviewers are required.
+3. Complete and submit: **`Formulario_07_informe_idoneidad_evaluadores.docx`**. **One per external reviewer and tribunal member, including substitutes**.
 4. Complete and submit: **`Formulario_08_informe_valoracion_evaluador_externo.docx`** (one per external reviewer).
-5. If requesting a **videoconference defense**, complete and sign **`Formulario_10_solicitud_defensa_por_videoconferencia.docx`**.
+5. If requesting a **videoconference defense**, complete and sign **`Formulario_10_solicitud_defensa_por_videoconferencia.docx`**. If not, delete the document.
 6. Attach the **final version of the thesis**.
 7. Attach the response document to the **experts**. *(No template available.)*
-8. For a **videoconference defense**, each tribunal member (including substitutes) must sign the acceptance form: **`Formulario_99_Acceptance_member_thesis_panel_defense_by_videoconference.docx`**.
-9. If there is **more than one foreign tribunal member**, the director must complete and sign the funding commitment: **`Formulario_99_cobertura_de_gastos_de_segundo_extranjero_en_el_tribunal.docx`**.
-10. If applying for an **Industrial Doctorate mention**, include a **final report** signed by the candidate, the company representative, and the supervisor(s). *(No template available.)*
+8. For a **videoconference defense**, each tribunal member (including substitutes) must sign the acceptance form: **`Formulario_99_Acceptance_member_thesis_panel_defense_by_videoconference.docx`**. If not, delete the `Formulario_99_tesis_videoconferencia` folder.
+9. If there is **more than one foreign tribunal member**, the director must complete and sign the funding commitment: **`Formulario_99_cobertura_de_gastos_de_segundo_extranjero_en_el_tribunal.docx`** **even if it is by videoconference**. If not, delete the document.
 
-Once the deposit is approved, the doctoral candidate's deadline stops running.
+> **Note:** Be aware that the CAPD **only evaluates** the documentation at its monthly meeting. **The final approval is granted by the EID**, which meets later and has more time to review the documentation, potentially requesting corrections. Once the EID approves the deposit, the doctoral candidate's deadline stops running.
 
 ---
 

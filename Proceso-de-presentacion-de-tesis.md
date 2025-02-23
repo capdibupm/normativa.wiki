@@ -1,7 +1,7 @@
 # Proceso de presentación de tesis
 
 ---
-*Fecha de última actualización: 2025-02-06*
+*Fecha de última actualización: 2025-02-23*
 
 ## Introducción
 
@@ -9,9 +9,9 @@
 
 Estás a punto de finalizar tu tesis y prepararte para la defensa. ¡Enhorabuena!
 
-El proceso previo a ese día conlleva cierta burocracia y suele durar entre **1.5 y 3 meses**. El calendario depende de las reuniones de **CAPDIB, CAD-TIC** y **EID**, que se reúnen una vez al mes (excepto en verano).
+El proceso previo a ese día conlleva cierta burocracia y suele durar entre **1.5 y 3 meses**. El calendario depende de las reuniones de **CAPDIB, CAD-TIC** y **EID**, que se reúnen una vez al mes (excepto en verano). Puedes consultar las fechas de las reuniones en la [web de la ETSIT](https://www.etsit.upm.es/estudios/doctorado/comite-area-doctoral-tic-comision-doctorado-eid-upm.html).
 
-El proceso se realiza parcialmente a través de [**Thesis**](https://www.upm.es/thesis/) y parcialmente mediante documentos digitales enviados por correo electrónico. Existen tres pasos principales:
+Los procesos se realizan parcialmente a través de [**Thesis**](https://www.upm.es/thesis/) y parcialmente mediante documentos digitales enviados por correo electrónico. Existen tres pasos principales:
 
 1. **Evaluación Previa**
 2. **Solicitud de Depósito**
@@ -19,7 +19,7 @@ El proceso se realiza parcialmente a través de [**Thesis**](https://www.upm.es/
 
 > **Importante:** Los documentos proporcionados están adaptados a nuestro Programa de Doctorado. Si encuentras otra información online, podría diferir ligeramente a la aquí presentada.
 
-Conserva las carpetas que te con los formularios durante todo el proceso y envíalas con la estructura de directorios facilitada para que su gestión sea más ordenada. Elimina los formularios que no sean necesarios en tu caso. La carpeta con los formularios está en: [**`docs_defense.zip`**](https://github.com/capdibupm/normativa).
+Conserva las carpetas y los formularios que te proporcionas durante todo el proceso y envíalas con la estructura de directorios y nombres facilitados para que su gestión sea más ordenada. Elimina los formularios que no sean necesarios en tu caso. La carpeta con los formularios está en: [**`docs_defense.zip`**](https://github.com/capdibupm/normativa). **Lee los ficheros README.txt de cada carpeta para más información.**
 
 Toda la información debe enviarse con copia a:
 
@@ -35,19 +35,21 @@ Toda la información debe enviarse con copia a:
 1. **Inicia el proceso en [Thesis](https://www.upm.es/thesis/).**
 2. Rellena la hoja de cálculo: **`indicios_calidad_programa_DIB.xlsx`**.
 3. Rellena el documento de actividades: **`solicitud_y_documento_de_actividades_formativas_DIB.docx`** y adjunta los justificantes correspondientes.
-4. Si solicitas confidencialidad en *Thesis*, completa y envía: **`Formulario_03_compromiso de confidencialidad.docx`**.
-5. **Adjunta el borrador de tu tesis**. Ha de ser la misma versión que enviarás al comité de expertos.
+4. Si solicitas confidencialidad en *Thesis*, completa y envía: **`Formulario_03_compromiso de confidencialidad.docx`**. Si no, borra la carpeta `2_confidencialidad`.
+5. Si solicitas la mención de **Doctorado Industrial**, **adjunta un informe final** firmado por el candidato, el representante de la empresa y el/los director/es. *(No existe plantilla.)* Si no, borra la carpeta `3_justificacion_doctorado_industrial`.
+6. **Adjunta el borrador de tu tesis** en la carpeta `borrador_de_tesis`. Ha de ser la misma versión que enviarás al comité de expertos.
 
 > Aunque en la teoría las CAPD seleccionan a los evaluadores externos y el tribunal, en la práctica esto no es real. Tú y tus directores conocéis mejor a los expertos en vuestra área que cualquier miembro de la CAPD, especialmente dada la diversidad de nuestro Programa de Doctorado. Por ello, **los doctorandos y sus directores son responsables de identificar y contactar a los expertos y miembros del tribunal**.
 
-Para agilizar el proceso y evitar problemas con los plazos, durante la **Evaluación Previa** se requiere que se aporte, de forma adelantada, alguna información correspondiente al **Paso 2: Solicitud de Depósito**.
+Para agilizar el proceso y evitar problemas con los plazos, durante la **Evaluación Previa** se requiere que se aporte, de forma adelantada, la información correspondiente al **Paso 2: Solicitud de Depósito**.
 
-> **Nota:** Si no se envía esta información, la Evaluación Previa podría completarse con éxito, pero la Solicitud de **Depósito podría sufrir retrasos** de al menos un mes, comprometiendo las fechas de depósito. La documentación incorrecta obligará al candidato a esperar a que se celebre la siguiente reunión de la CAPD (aproximadamente mensual).
+> **Nota:** Si no se envía esta información, la Evaluación Previa podría completarse con éxito, pero la Solicitud de **Depósito podría sufrir retrasos** de al menos un mes, comprometiendo las fechas de depósito. La documentación incorrecta tras la Solicitud de Depósito obligará al candidato a esperar a que se celebre la siguiente reunión de la CAPD (aproximadamente mensual). La documentación correcta NO adelanta el proceso -ya que los tiempos los marca la plataforma Thesis y la EID-, pero sí evita retrasos en caso de que esté mal.
 
 Por tanto, durante la **Evaluación Previa** también se debe completar:
 
-6. Completa y firma: **`Formulario_06_propuesta_panel_evaluadores_externos.docx`**.
-7. Completa **¡sin firmar!**: **`Formulario_09_propuesta_tribunal_tesis.docx`**.
+7. Completa y firma: **`Formulario_06_propuesta_panel_evaluadores_externos.docx`**. Se requiere un **mínimo de 2** y un máximo de 3 evaluadores externos.
+8. **Si optas a mención internacional**, en este punto completa y envía **`Formulario_07_informe_idoneidad_evaluador_internacional.docx`**. Ha de haber **un documento por cada evaluador internacional**. Si no, borra la carpeta `Formulario_07` de la carpeta `1_formularios_evaluacion_previa`.
+9. Completa **¡sin firmar!**: **`Formulario_09_propuesta_tribunal_tesis.docx`**.
 
 ---
 
@@ -62,16 +64,15 @@ El candidato trabajará de forma iterativa con el comité de expertos en el docu
 
 1. **Inicia el proceso en [Thesis](https://www.upm.es/thesis/).**
 2. Completa, firma y envía: **`Formulario_05_declaracion_autoria.docx`**.
-3. Completa y envía: **`Formulario_07_informe_idoneidad_evaluadores.docx`**. Ha de haber **uno por cada evaluador externo y miembro del tribunal, incluyendo suplentes**. Se requiere un **mínimo de 2** y un máximo de 3 evaluadores externos.
+3. Completa y envía: **`Formulario_07_informe_idoneidad_evaluadores.docx`**. Ha de haber **uno por cada evaluador externo y miembro del tribunal, incluyendo suplentes**.
 4. Completa y envía: **`Formulario_08_informe_valoracion_evaluador_externo.docx`**. Uno por cada evaluador externo.
-5. Si solicitas una **defensa por videoconferencia**, completa y firma: **`Formulario_10_solicitud_defensa_por_videoconferencia.docx`**.
+5. Si solicitas una **defensa por videoconferencia**, completa y firma: **`Formulario_10_solicitud_defensa_por_videoconferencia.docx`**. Si no, borra el documento.
 6. Adjunta la **versión final de la tesis**.
 7. Adjunta el documento de respuesta a los  los **expertos**. *(No existe plantilla.)*
-8. Para una **defensa por videoconferencia**, cada miembro del tribunal (incluyendo suplentes) debe firmar el formulario de aceptación: **`Formulario_99_Acceptance_member_thesis_panel_defense_by_videoconference.docx`**.
-9. Si hay **más de un miembro extranjero en el tribunal**, el director debe completar y firmar el compromiso de financiación: **`Formulario_99_cobertura_de_gastos_de_segundo_extranjero_en_el_tribunal.docx`**. 
-10. Si solicitas la mención de **Doctorado Industrial**, **adjunta un informe final** firmado por el candidato, el representante de la empresa y el/los director/es. *(No existe plantilla.)*
+8. Para una **defensa por videoconferencia**, cada miembro del tribunal (incluyendo suplentes) debe firmar el formulario de aceptación: **`Formulario_99_Acceptance_member_thesis_panel_defense_by_videoconference.docx`**. Si no, y la carpeta `Formulario_99_tesis_videoconferencia`.
+9. Si hay **más de un miembro extranjero en el tribunal**, el director debe completar y firmar el compromiso de financiación: **`Formulario_99_cobertura_de_gastos_de_segundo_extranjero_en_el_tribunal.docx`** **incluso aunque sea por videoconferencia**. Si no, borra el documento.
 
-Una vez aprobado el depósito, el tiempo límite del doctorando deja de correr.
+> **Nota:** Ten en cuenta que la CAPD **solo valora** la documentación en su reunión mensual. **La aprobación definitiva se realiza por la EID**, que se reúne posteriormente y tiene más tiempo para revisar la documentación, pudiendo solicitar correcciones. Una la EID apruebe el depósito, el tiempo límite del doctorando deja de correr.
 
 ---
 

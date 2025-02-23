@@ -10,3 +10,11 @@ El compromiso de supervisión es un documento que se firma entre el doctorando y
 - :three: Envía :email: el documento firmado al Presidente y Secretario del programa:
   - **Programa de Doctorado en Ingeniería Biomédica:** `pd.ingbiomed@upm.es`
   - **Secretario del programa, Josué Pagán Ortiz:** `j.pagan@upm.es`
+
+---
+
+<div align="center">
+  <p><strong>Thanks for visiting our Wiki!</strong></p>
+  <p>🚀 <em>Stay curious. Keep innovating.</em> 🚀</p>
+  <p>Built with ❤️ by <a href="https://github.com/josueportiz">Josué Pagán</a></p>
+</div>

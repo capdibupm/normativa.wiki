@@ -10,3 +10,11 @@ The supervision commitment agreement is a document signed between the doctoral c
 - :three: Send :email: the signed document to the President and Secretary of the program:
   - **Biomedical Engineering Doctoral Program:** `pd.ingbiomed@upm.es`
   - **Program Secretary, Josué Pagán Ortiz:** `j.pagan@upm.es`
+
+---
+
+<div align="center">
+  <p><strong>Thanks for visiting our Wiki!</strong></p>
+  <p>🚀 <em>Stay curious. Keep innovating.</em> 🚀</p>
+  <p>Built with ❤️ by <a href="https://github.com/josueportiz">Josué Pagán</a></p>
+</div>

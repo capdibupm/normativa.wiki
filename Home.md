@@ -10,3 +10,11 @@ Esta Wiki contiene información y enlaces a los principales documentos de inter�
 *This Wiki contains information and links to the main documents of interest for the doctoral students of the Biomedical Engineering Doctoral Program at the Universidad Politécnica de Madrid.*
 
 :uk: [Go to the English version](https://github.com/capdibupm/normativa/wiki/Thesis-procedures-CAPDIB)
+
+---
+
+<div align="center">
+  <p><strong>Thanks for visiting our Wiki!</strong></p>
+  <p>🚀 <em>Stay curious. Keep innovating.</em> 🚀</p>
+  <p>Built with ❤️ by <a href="https://github.com/josueportiz">Josué Pagán</a></p>
+</div>
