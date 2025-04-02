@@ -1,7 +1,7 @@
 # Proceso de presentación de tesis
 
 ---
-*Fecha de última actualización: 2025-02-23*
+*Fecha de última actualización: 2025-04-02*
 
 ## Introducción
 
@@ -61,6 +61,14 @@ El candidato trabajará de forma iterativa con el comité de expertos en el docu
 
 > **Recordatorio:** Revisa la normativa y utiliza la plantilla proporcionada por la UPM, disponible en:  
 > [Sitio web de Estudios de Doctorado UPM](https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado)
+> 
+> Algunas cosas en las que debes prestar atención:
+> 
+> - **El año** que debe aparecer es el año en el que se sube el documento a la plataforma Thesis, no el de la versión que se mandó a los evaluadores.
+> - No se debe olvidar incluir la filiación y posición de los directores.
+> - No hay que incluir en el nombre del programa de doctorado el código de éste, *i.e.* no poner `09E7`, ni el acrónimo **DIB** sino **Doctorado en Ingeniería Biomédica**, o en inglés **Doctoral Degree in Biomedical Engineering**.
+>
+> Si hay algún fallo que note la EID **en la portada**, os hará realizar una Fé de Erratas, de **solo la portada**, que se subirá a la plataforma Thesis.
 
 1. **Inicia el proceso en [Thesis](https://www.upm.es/thesis/).**
 2. Completa, firma y envía: **`Formulario_05_declaracion_autoria.docx`**.
@@ -68,11 +76,11 @@ El candidato trabajará de forma iterativa con el comité de expertos en el docu
 4. Completa y envía: **`Formulario_08_informe_valoracion_evaluador_externo.docx`**. Uno por cada evaluador externo.
 5. Si solicitas una **defensa por videoconferencia**, completa y firma: **`Formulario_10_solicitud_defensa_por_videoconferencia.docx`**. Si no, borra el documento.
 6. Adjunta la **versión final de la tesis**.
-7. Adjunta el documento de respuesta a los  los **expertos**. *(No existe plantilla.)*
+7. Adjunta el documento de respuesta a los  los **expertos**. Para ello, completa y firma: **`Formulario_09_respuesta_a_informes_de_evaluadores_externos.docx`**.
 8. Para una **defensa por videoconferencia**, cada miembro del tribunal (incluyendo suplentes) debe firmar el formulario de aceptación: **`Formulario_99_Acceptance_member_thesis_panel_defense_by_videoconference.docx`**. Si no, y la carpeta `Formulario_99_tesis_videoconferencia`.
 9. Si hay **más de un miembro extranjero en el tribunal**, el director debe completar y firmar el compromiso de financiación: **`Formulario_99_cobertura_de_gastos_de_segundo_extranjero_en_el_tribunal.docx`** **incluso aunque sea por videoconferencia**. Si no, borra el documento.
 
-> **Nota:** Ten en cuenta que la CAPD **solo valora** la documentación en su reunión mensual. **La aprobación definitiva se realiza por la EID**, que se reúne posteriormente y tiene más tiempo para revisar la documentación, pudiendo solicitar correcciones. Una la EID apruebe el depósito, el tiempo límite del doctorando deja de correr.
+> **Nota:** Ten en cuenta que la CAPD **solo valora** la documentación en su reunión mensual. **La aprobación definitiva se realiza por la EID**, que se reúne posteriormente y tiene más tiempo para revisar la documentación, pudiendo solicitar correcciones. Una vez la EID apruebe el depósito, el tiempo límite del doctorando deja de correr.
 
 ---
 

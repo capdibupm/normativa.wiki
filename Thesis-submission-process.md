@@ -1,7 +1,7 @@
 # Thesis submission process
 
 ---
-*Date of last update: 2025-02-23*
+*Date of last update: 2025-04-02*
 
 ## Introduction
 
@@ -61,6 +61,14 @@ The candidate will work iteratively with the expert committee on the thesis docu
 
 > **Reminder:** Please review the regulations and use the **UPM template**, available at:  
 > [UPM Doctoral Studies Website](https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado)
+>
+> Some things to pay attention to:
+>
+> - **The year** that should appear is the year in which the document is uploaded to the Thesis platform, not the year of the version sent to the reviewers.
+> - Do not forget to include the affiliation and position of the directors.
+> - Do not include the program code, *i.e.* do not put `09E7`, nor the acronym **DIB**, but rather **Doctorado en Ingeniería Biomédica**, or in English **Doctoral Degree in Biomedical Engineering**.
+> 
+> If there is any mistake that the EID notices **on the cover pages**, you will have to make an *Erratum* for **only the cover pages**, which will be uploaded to the Thesis platform.
 
 1. **Initiate the process in [Thesis](https://www.upm.es/thesis/).**
 2. Complete, sign, and submit: **`Formulario_05_declaracion_autoria.docx`**.
@@ -68,7 +76,7 @@ The candidate will work iteratively with the expert committee on the thesis docu
 4. Complete and submit: **`Formulario_08_informe_valoracion_evaluador_externo.docx`** (one per external reviewer).
 5. If requesting a **videoconference defense**, complete and sign **`Formulario_10_solicitud_defensa_por_videoconferencia.docx`**. If not, delete the document.
 6. Attach the **final version of the thesis**.
-7. Attach the response document to the **experts**. *(No template available.)*
+7. Attach the response document to the **experts**. To do this, complete and sign: **`Formulario_09_respuesta_a_informes_de_evaluadores_externos.docx`**.
 8. For a **videoconference defense**, each tribunal member (including substitutes) must sign the acceptance form: **`Formulario_99_Acceptance_member_thesis_panel_defense_by_videoconference.docx`**. If not, delete the `Formulario_99_tesis_videoconferencia` folder.
 9. If there is **more than one foreign tribunal member**, the director must complete and sign the funding commitment: **`Formulario_99_cobertura_de_gastos_de_segundo_extranjero_en_el_tribunal.docx`** **even if it is by videoconference**. If not, delete the document.
 

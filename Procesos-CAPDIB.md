@@ -1,7 +1,7 @@
 # Procesos de tesis CAPDIB
 
 ---
-*Fecha de última actualización: 2025-02-06*
+*Fecha de última actualización: 2025-02-23*
 
 | Trámite      | Descripción | Enlace     |
 | :---        |    :---   |          :--- |

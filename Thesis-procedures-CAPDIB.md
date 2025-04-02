@@ -1,7 +1,7 @@
 # Thesis procedures CAPDIB
 
 ---
-*Date of last update: 2025-02-06*
+*Date of last update: 2025-02-23*
 
 | Procedure      | Description | Link     |
 | :---        |    :---   |          :--- |
