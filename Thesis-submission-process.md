@@ -32,6 +32,10 @@ All information should be sent with a copy to:
 
 ## 1) Preliminary Evaluation
 
+This step is essential to continue with the process. Without the approval of the preliminary evaluation by the **CAPD**, you cannot initiate the deposit request in [Thesis](https://www.upm.es/thesis/).
+
+![Preliminary evaluation](images/eval_previa_en.png)
+
 1. **Initiate the process in [Thesis](https://www.upm.es/thesis/).**
 2. Complete the spreadsheet: **`indicios_calidad_programa_DIB.xlsx`**.
 3. Complete the activity document: **`solicitud_y_documento_de_actividades_formativas_DIB.docx`** and attach the corresponding justification documents.
@@ -53,7 +57,9 @@ Therefore, during **Preliminary Evaluation**, you must also:
 
 ---
 
-## 2) Deposit Request
+## 2) Deposit request
+
+![Deposit request](images/deposit_en.png)
 
 Once the **Preliminary Evaluation** is approved, the doctoral candidate proceeds with the deposit request. If the expert committee and tribunal are well selected, these documents can be prepared in parallel.
 
@@ -91,6 +97,8 @@ After the thesis deposit is accepted, the thesis will be publicly available for 
 
 After this period, the defense can proceed. We recommend that **students and supervisors coordinate a defense date with the tribunal in advance** to avoid unnecessary delays.
 
+![Defense authorization (CAD-TIC)](images/defense_en.png)
+
 1. The doctoral candidate must send to the tribunal:
     - **Thesis draft**.
     - **Response document to the experts**.
@@ -98,12 +106,14 @@ After this period, the defense can proceed. We recommend that **students and sup
     - **Document of activities**: **`solicitud_y_documento_de_actividades_formativas_DIB.docx`**. According to the regulations, despite it does not count for the final grade, it completes the documentation on the candidate's training.
 2. To publicize the defense, the **candidate and supervisors** must complete and send the **defense poster** to the administrative secretariat of ETSIT at: `negociado.doctorado.etsit@upm.es`.  
   If the defense is **online**, the public videoconference link will be provided. A poster template with the minimum required information is attached as **`1_cartel_lectura_tesis_plantilla_capdib.docx`** (note that there is no official format).
-1. Before the defense, to **expedite post-defense steps**, the candidate must complete their **Teseo profile** on the Ministry's website.  
+3. Before the defense, to **expedite post-defense steps**, the candidate must complete their **Teseo profile** on the Ministry's website.  
   Refer to **`Teseo-procedimiento-de-tramitacion.pdf`** for the procedure. After completion, and following the defense and the opening of *Cum Laude* envelopes, the CAPD administrative secretary will record the final grade in Teseo.
+
+> Even if the 15 days of public exposition have passed, **you will not be able to defend your thesis until the CAD-TIC has approved the tribunal and authorized the defense in a formal meeting**. If there are no incidents (normally there are none), the defense can be scheduled after the next meeting. You will receive an email confirming the defense authorization and the panel. Be careful with the dates, do not put it too close to the CAD-TIC meeting, because if there is any problem with the tribunal, you will have to wait for the next meeting to be able to defend it. Remember that the CAD-TIC meeting schedule is available on the [ETSIT website](https://www.etsit.upm.es/estudios/doctorado/comite-area-doctoral-tic-comision-doctorado-eid-upm.html).
 
 ---
 
-## Important Contacts
+## Important contacts
 
 - **Doctoral Program in Biomedical Engineering:** `pd.ingbiomed@upm.es`
 - **Program Secretary, Josué Pagán Ortiz:** `j.pagan@upm.es`

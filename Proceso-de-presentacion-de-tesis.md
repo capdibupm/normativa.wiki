@@ -11,7 +11,7 @@ Estás a punto de finalizar tu tesis y prepararte para la defensa. ¡Enhorabuena
 
 El proceso previo a ese día conlleva cierta burocracia y suele durar entre **1.5 y 3 meses**. El calendario depende de las reuniones de **CAPDIB, CAD-TIC** y **EID**, que se reúnen una vez al mes (excepto en verano). Puedes consultar las fechas de las reuniones en la [web de la ETSIT](https://www.etsit.upm.es/estudios/doctorado/comite-area-doctoral-tic-comision-doctorado-eid-upm.html).
 
-Los procesos se realizan parcialmente a través de [**Thesis**](https://www.upm.es/thesis/) y parcialmente mediante documentos digitales enviados por correo electrónico. Existen tres pasos principales:
+Los procesos se realizan parcialmente a través de [**Thesis**](https://www.upm.es/thesis/) y parcialmente mediante documentos digitales enviados por correo electrónico. Existen tres pasos principales, que deben completarse en orden:
 
 1. **Evaluación Previa**
 2. **Solicitud de Depósito**
@@ -19,7 +19,7 @@ Los procesos se realizan parcialmente a través de [**Thesis**](https://www.upm.
 
 > **Importante:** Los documentos proporcionados están adaptados a nuestro Programa de Doctorado. Si encuentras otra información online, podría diferir ligeramente a la aquí presentada.
 
-Conserva las carpetas y los formularios que te proporcionas durante todo el proceso y envíalas con la estructura de directorios y nombres facilitados para que su gestión sea más ordenada. Elimina los formularios que no sean necesarios en tu caso. La carpeta con los formularios está en: [**`docs_defense.zip`**](https://github.com/capdibupm/normativa). **Lee los ficheros README.txt de cada carpeta para más información.**
+Conserva las carpetas y los formularios que te proporcionamos durante todo el proceso y envíalas con la estructura de directorios y nombres facilitados para que su gestión sea más ordenada. Elimina los formularios que no sean necesarios en tu caso. La carpeta con los formularios está en: [**`docs_defense.zip`**](https://github.com/capdibupm/normativa). **Lee los ficheros README.txt de cada carpeta para más información.**
 
 Toda la información debe enviarse con copia a:
 
@@ -30,7 +30,21 @@ Toda la información debe enviarse con copia a:
 
 ---
 
-## 1) Evaluación Previa
+## Cronograma orientativo del proceso
+
+| Paso | Duración estimada | Observaciones |
+|------|-------------------|----------------|
+| Evaluación previa (CAPD) | 1–4 semanas | Depende de la próxima reunión |
+| Revisión EID + exposición pública | 2 semanas + 15 días | Exposición no es inmediata |
+| Aprobación tribunal + defensa (CAD-TIC) | 1–3 semanas | Requiere nueva reunión CAD-TIC |
+
+---
+
+## 1) Evaluación previa
+
+Este paso es imprescindible para poder continuar con el proceso. Sin la aprobación de la evaluación previa por parte de la **CAPD**, no se puede iniciar la solicitud de depósito en [Thesis](https://www.upm.es/thesis/).
+
+![Evaluación previa](images/eval_previa_es.png)
 
 1. **Inicia el proceso en [Thesis](https://www.upm.es/thesis/).**
 2. Rellena la hoja de cálculo: **`indicios_calidad_programa_DIB.xlsx`**.
@@ -53,7 +67,9 @@ Por tanto, durante la **Evaluación Previa** también se debe completar:
 
 ---
 
-## 2) Solicitud de Depósito
+## 2) Solicitud de depósito
+
+![Depósito y exposición pública](images/deposit_es.png)
 
 Una vez aprobada la **Evaluación Previa**, el doctorando procede con la solicitud de depósito. Si el comité de expertos y el tribunal están bien seleccionados, estos documentos pueden prepararse en paralelo.
 
@@ -82,6 +98,11 @@ El candidato trabajará de forma iterativa con el comité de expertos en el docu
 
 > **Nota:** Ten en cuenta que la CAPD **solo valora** la documentación en su reunión mensual. **La aprobación definitiva se realiza por la EID**, que se reúne posteriormente y tiene más tiempo para revisar la documentación, pudiendo solicitar correcciones. Una vez la EID apruebe el depósito, el tiempo límite del doctorando deja de correr.
 
+> **Importante:** Una vez el depósito es validado por la **CAPD**, la **EID** revisa toda la documentación. Si todo es correcto:
+> 
+> - La tesis se pone en **exposición pública durante 15 días naturales**.
+> - El **tribunal propuesto** se envía a la **CAD-TIC** para su **aprobación formal en su próxima reunión**.
+
 ---
 
 ## 3) Defensa
@@ -90,6 +111,8 @@ Después de que se acepte el depósito de la tesis, esta se publicará durante *
 [Depósitos de Tesis UPM](https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/Tesis/TesisDeposito)
 
 Transcurrido este período, se podrá proceder a la defensa. Recomendamos que **los estudiantes y sus directores que coordinen una fecha de defensa con el tribunal de antemano** para evitar retrasos innecesarios.
+
+![Autorización de defensa (CAD-TIC)](images/defense_es.png)
 
 1. El doctorando debe enviar al tribunal:
     - **Borrador de la tesis**.
@@ -101,9 +124,11 @@ Transcurrido este período, se podrá proceder a la defensa. Recomendamos que **
 3. Antes de la defensa, y para **acelerar los pasos posteriores**, el candidato debe completar su perfil en **Teseo** en la web del Ministerio.  
   Consulta **`Teseo-procedimiento-de-tramitacion.pdf`** para conocer el procedimiento. Una vez cumplimentado y tras la defensa y la apertura de sobres de *Cum Laude*, la secretaría administrativa de la CAPD introducirá la calificación final en Teseo.
 
+> **Importante:** Aunque hayan pasado los 15 días de exposición pública, **no podrás defender tu tesis hasta que la CAD-TIC haya aprobado el tribunal y autorizado la defensa en reunión formal**. Si no hay incidencias (lo normal es que no haya), la defensa podrá programarse tras la siguiente reunión. Recibirás un correo electrónico confirmando la autorización de defensa y el tribunal. Ten cuidado con las fechas, no la pongas muy cerca de la reunión de la CAD-TIC, ya que si hay algún problema con el tribunal, tendrás que esperar a la siguiente reunión para poder defenderla. Recuerda que el calendario de reuniones de la CAD-TIC está disponible en la [web de la ETSIT](https://www.etsit.upm.es/estudios/doctorado/comite-area-doctoral-tic-comision-doctorado-eid-upm.html).
+
 ---
 
-## Contactos Importantes
+## Contactos importantes
 
 - **Programa de Doctorado en Ingeniería Biomédica:** `pd.ingbiomed@upm.es`
 - **Secretario del programa, Josué Pagán Ortiz:** `j.pagan@upm.es`
