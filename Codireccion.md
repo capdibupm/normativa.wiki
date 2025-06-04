@@ -13,12 +13,12 @@ En resumen, lo que indica la normativa UPM es lo siguiente:
 - Estar adscrito a la universidad proponente o, en su defecto, tener un convenio específico de colaboración.
 - Se requiere la autorización expresa de la autoridad responsable de la universidad u organismo de procedencia del solicitante.
   
-## Pasos para solicitar codirección
+## Pasos para el alta como profesor del programa
 
 1. Acceder al enlace del formulario de Thesis específico para que personas externas a la UPM puedan solicitar cuenta de servicios Thesis: [https://www.upm.es/atencion_usuario/solicitud.upm?peticion=2750](https://www.upm.es/atencion_usuario/solicitud.upm?peticion=2750).
 2. Que el investigador solicitante lo rellene para conseguir así acceso a Thesis. Una vez conseguido podrá formular su solicitud de alta a través de la propia plataforma [**Thesis**](https://www.upm.es/thesis/).
 
-## Normativa UPM para altas de investigadores
+### Normativa UPM para altas de investigadores
 
 En particular hay que prestar atención al punto **"3. PROCEDIMIENTO DE SOLICITUD DE ALTA"**, que indica que: el **Doctor** interesado en incorporarse como investigador en un programa de doctorado presentará su solicitud —este paso actualmente corresponde a la solicitud **a través de Thesis** antes mencionada— ante la Comisión Académica del Programa de Doctorado, adjuntando:
   
@@ -31,6 +31,20 @@ En particular hay que prestar atención al punto **"3. PROCEDIMIENTO DE SOLICITU
   - **Autorización expresa para participar en el programa de doctorado emitida por la autoridad responsable de la universidad u organismo o empresa de procedencia del solicitante.** Esto varía con la universidad. Algunas tienen implementado el mecanismo para dar permisos, pero otras, no, y hay dudas, y hay que preguntar. Se han visto casos en que valía la firma del coordinador del programa de doctorado en la universidad origen, o del Vicerrectorado de Investigación.
   
 Si todo ha ido bien, la Comisión Académica del Programa de Doctorado lo incluirá en su próxima reunión. **La CAPDIB solo informa** favorable o desfavorablemente, pero **no toma la decisión** sobre la admisión de nuevos investigadores, ya que se eleva y **lo decide la CAD-TIC** en su próxima reunión.  Puedes consultar las fechas de las reuniones en la [web de la ETSIT](https://www.etsit.upm.es/estudios/doctorado/comite-area-doctoral-tic-comision-doctorado-eid-upm.html).
+
+## Solicitud de codirección
+
+Una vez que el nuevo director ha sido admitido, el estudiante, desde [**Thesis**](https://www.upm.es/thesis/), debe iniciar la solicitud de codirección. Allí podrá **seleccionar el nombre del nuevo director** de tesis, y se le solicitará que aporte la siguiente información:
+
+- Indicar si es: (i) **interdisciplinar** (la mayoría de las veces), (ii) interinstitucional, (iii) internacional, o (iv) de formación (si el director actual es un profesor en formación).
+- Campo conocimiento del director actual.
+- Campo conocimiento del director propuesto.
+- Justificación de la colaboración del director actual.
+- Justificación de la colaboración del codirector propuesto.
+
+En la justificación de la necesidad de añadir un codirector a su tesis, hay que dejar claro que se **complementa la dirección actual**, y que la **aportación es ortogonal** a la dirección actual, y no una duplicación de la misma. El nuevo director de tesis debe justificar su interés en participar en la dirección de la tesis, explicando cómo su experiencia y conocimientos son relevantes para el proyecto de investigación del estudiante.
+
+Tanto el director actual como el nuevo codirector deben aceptar la solicitud de codirección desde [**Thesis**](https://www.upm.es/thesis/). Una vez aceptada, se enviará a la Comisión Académica del Programa de Doctorado para su aprobación.
 
 ¡Buena suerte con tu codirección!
 
