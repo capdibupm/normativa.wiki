@@ -109,9 +109,7 @@ After this period, the defense can proceed. We recommend that **students and sup
 3. Before the defense, to **expedite post-defense steps**, the candidate must complete their **Teseo profile** on the Ministry's website.  
   Refer to **`Teseo-procedimiento-de-tramitacion.pdf`** for the procedure. After completion, and following the defense and the opening of *Cum Laude* envelopes, the CAPD administrative secretary will record the final grade in Teseo.
 
-    <div style="border: 2px solid red; background-color: #f8d7da; padding: 10px; border-radius: 5px;">
-      <strong>Warning!</strong> The department you have to select in the platform is: <strong>Departamento de Tecnología Fotónica y Bioingeniería</strong>. 
-    </div>
+    > **Warning!** The department you have to select in the platform is: **Departamento de Tecnología Fotónica y Bioingeniería**.
 
 > **Important:** Even if the 15 days of public exposition have passed, **you will not be able to defend your thesis until the CAD-TIC has approved the tribunal and authorized the defense in a formal meeting**. If there are no incidents (normally there are none), the defense can be scheduled after the next meeting. You will receive an email confirming the defense authorization and the panel. Be careful with the dates, do not put it too close to the CAD-TIC meeting, because if there is any problem with the tribunal, you will have to wait for the next meeting to be able to defend it. Remember that the CAD-TIC meeting schedule is available on the [ETSIT website](https://www.etsit.upm.es/estudios/doctorado/comite-area-doctoral-tic-comision-doctorado-eid-upm.html).
 
