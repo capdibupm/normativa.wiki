@@ -1,7 +1,7 @@
 # Proceso de presentación de tesis
 
 ---
-*Fecha de última actualización: 2025-04-02*
+*Fecha de última actualización: 2025-06-17*
 
 ## Introducción
 
@@ -26,7 +26,15 @@ Toda la información debe enviarse con copia a:
 - **Programa de Doctorado en Ingeniería Biomédica:** `pd.ingbiomed@upm.es`
 - **Secretario del programa, Josué Pagán Ortiz:** `j.pagan@upm.es`
 
-> **¡Atención!** Los miembros del tribunal y expertos externos deben usar firma electrónica siempre que sea posible. Es obligatoria para los residentes en España y para aquellos extranjeros que dispongan de ella. En caso de que un residente en el extranjero no cuente con firma electrónica, se aceptará provisionalmente una firma digital no certificada (por ejemplo, escaneada o mediante Adobe Reader). Debido al elevado número de expertos extranjeros sin firma electrónica, esta medida se mantendrá hasta que la UPM implemente un sistema alternativo para ellos.
+> **¡Atención!** Los miembros del tribunal y expertos externos deben usar firma electrónica siempre que sea posible. Es obligatoria para los residentes en España y para aquellos extranjeros que dispongan de ella.
+> 
+> En caso de que un residente en el extranjero no cuente con firma electrónica, se aceptará el sistema de firma electrónica válido en su país siempre que sea un sistema de firma electrónica avanzada reconocido por la Unión Europea. Muchos países tienen sistemas de firma electrónica válidos para documentos oficiales. Alguno de los sistemas de firma electrónica reconocidos en la Unión Europea como, por ejemplo:
+>  - [YOUSIGN](https://yousign.com/): https://yousign.com/
+>  - [DOCUSIGN](https://www.docusign.com/): https://www.docusign.com/
+> 
+> **El Acta de Defensa debe de firmarse con firma electrónica, especialmente si alguno de los miembros participa por videoconferencia. Solo se admitirá firma manuscrita si todos firman de forma manuscrita el día de la defensa.**
+> 
+> Debido al elevado número de expertos extranjeros sin firma electrónica, esta medida se mantendrá hasta que la UPM implemente un sistema alternativo para ellos.
 
 ---
 

@@ -1,7 +1,7 @@
 # Thesis submission process
 
 ---
-*Date of last update: 2025-04-02*
+*Date of last update: 2025-06-17*
 
 ## Introduction
 
@@ -26,7 +26,15 @@ All information should be sent with a copy to:
 - **Doctoral Program in Biomedical Engineering:** `pd.ingbiomed@upm.es`
 - **Program Secretary, Josué Pagán Ortiz:** `j.pagan@upm.es`
 
-> **Warning!** Both the panel proposal and the suitability reports must be electronically signed whenever possible. This is mandatory for residents in Spain and for foreign residents who have an electronic signature. For those abroad without one, a provisional non-certified digital signature (e.g., scanned or via Adobe Reader) is acceptable. Given the high number of foreign experts lacking an electronic signature, this measure will remain in effect until UPM implements an alternative system.
+> **Warning!** Both the panel proposal and the suitability reports must be electronically signed whenever possible. This is mandatory for residents in Spain and for foreign residents who have an electronic signature. 
+>
+> In the case that a resident abroad does not have an electronic signature, the electronic signature system valid in his/her country will be accepted as long as it is an advanced electronic signature system recognized by the European Union. Many countries have electronic signature systems valid for official documents. Some of the electronic signature systems recognized in the European Union are, for example:
+>  - [YOUSIGN](https://yousign.com/): https://yousign.com/
+>  - [DOCUSIGN](https://www.docusign.com/): https://www.docusign.com/
+>
+> **The Defense Report (Actm deuset nsa) be signed with an electronic signature, especially if any of the members participate by videoconference. A handwritten signature will only be accepted if all members sign by hand on the day of the defense.**
+> 
+> Given the high number of foreign experts lacking an electronic signature, this measure will remain in effect until UPM implements an alternative system.
 
 ---
 
