@@ -4,11 +4,9 @@
 
 ---
 
-<div style="border: 2px solidrgb(204, 0, 170); background-color:rgba(95, 255, 207, 0.67); padding: 15px; border-radius: 8px; font-size: 1.1em; margin-bottom: 20px;">
-  <strong>📅 Próxima reunión CAPD / Next CAPD meeting</strong><br><br>
-  <span style="color:#333;"><strong>ES:</strong> La próxima reunión de la CAPD será el <strong>11 de julio de 2025</strong>.</span><br>
-  <span style="color:#333;"><strong>EN:</strong> The next CAPD meeting will take place on <strong>July 11th, 2025</strong>.</span>
-</div>
+> 📅 **Próxima reunión CAPD / Next CAPD meeting**  
+> **ES:** La próxima reunión de la CAPD será el **11 de julio de 2025**.  
+> **EN:** The next CAPD meeting will take place on **July 11th, 2025**.
 
 ---
 
