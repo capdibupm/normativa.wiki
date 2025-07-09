@@ -1,7 +1,7 @@
 # Proceso de presentación de tesis
 
 ---
-*Fecha de última actualización: 2025-06-17*
+*Fecha de última actualización: 2025-07-09*
 
 ## Introducción
 
@@ -26,11 +26,14 @@ Toda la información debe enviarse con copia a:
 - **Programa de Doctorado en Ingeniería Biomédica:** `pd.ingbiomed@upm.es`
 - **Secretario del programa, Josué Pagán Ortiz:** `j.pagan@upm.es`
 
-> **¡Atención!** Los miembros del tribunal y expertos externos deben usar firma electrónica siempre que sea posible. Es obligatoria para los residentes en España y para aquellos extranjeros que dispongan de ella.
+> **¡Atención!** Los miembros del tribunal y expertos externos deben usar firma electrónica siempre que sea posible. **Es obligatoria para los residentes en España y para aquellos extranjeros que dispongan de ella**.
 > 
-> En caso de que un residente en el extranjero no cuente con firma electrónica, se aceptará el sistema de firma electrónica válido en su país siempre que sea un sistema de firma electrónica avanzada reconocido por la Unión Europea. Muchos países tienen sistemas de firma electrónica válidos para documentos oficiales. Alguno de los sistemas de firma electrónica reconocidos en la Unión Europea como, por ejemplo:
+> En caso de que un residente en el extranjero no cuente con firma electrónica, se aceptará el sistema de firma electrónica válido en su país siempre que sea un sistema de firma electrónica avanzada **reconocido por la Unión Europea**. Muchos países tienen sistemas de firma electrónica válidos para documentos oficiales. Alguno de los sistemas de firma electrónica reconocidos en la Unión Europea como, por ejemplo:
 >  - [YOUSIGN](https://yousign.com/): https://yousign.com/
 >  - [DOCUSIGN](https://www.docusign.com/): https://www.docusign.com/
+>  - [Adobe Acrobat Sign](https://acrobat.adobe.com/es/es/sign.html) mediante un certificado emitido por un proveedor incluido en la [lista de confianza de la UE de Adobe](https://helpx.adobe.com/es/document-cloud/kb/european-union-trust-lists.html) (EUTL). Al abrir una cuenta en [https://secure.echosign.com/public/login](https://secure.echosign.com/public/login) se puede tanto firmar documentos directamente como **enviar invitaciones con los documentos para que los investigadores extranjeros puedan firmar**. **Si se envía la invitación con el documento especificando el correo del investigador extranjero, éste puede firmarlo sin necesidad de abrir cuenta.** Desde la aplicación se firman los documentos con un certificado incluido en EUTL.
+>
+> ![Firma con Adobe Acrobat Sign](images/signature_adobe.png)
 > 
 > **El Acta de Defensa debe de firmarse con firma electrónica, especialmente si alguno de los miembros participa por videoconferencia. Solo se admitirá firma manuscrita si todos firman de forma manuscrita el día de la defensa.**
 > 

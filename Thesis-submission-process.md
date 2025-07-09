@@ -1,7 +1,7 @@
 # Thesis submission process
 
 ---
-*Date of last update: 2025-06-17*
+*Date of last update: 2025-07-09*
 
 ## Introduction
 
@@ -28,9 +28,12 @@ All information should be sent with a copy to:
 
 > **Warning!** Both the panel proposal and the suitability reports must be electronically signed whenever possible. This is mandatory for residents in Spain and for foreign residents who have an electronic signature. 
 >
-> In the case that a resident abroad does not have an electronic signature, the electronic signature system valid in his/her country will be accepted as long as it is an advanced electronic signature system recognized by the European Union. Many countries have electronic signature systems valid for official documents. Some of the electronic signature systems recognized in the European Union are, for example:
+> In the case that a resident abroad does not have an electronic signature, the electronic signature system valid in his/her country will be accepted as long as it is an advanced electronic signature system **recognized by the European Union**. Many countries have electronic signature systems valid for official documents. Some of the electronic signature systems recognized in the European Union are, for example:
 >  - [YOUSIGN](https://yousign.com/): https://yousign.com/
 >  - [DOCUSIGN](https://www.docusign.com/): https://www.docusign.com/
+> - [Adobe Acrobat Sign](https://acrobat.adobe.com/es/es/sign.html) using a certificate issued by a provider included in the [EU Trust List of Adobe](https://helpx.adobe.com/es/document-cloud/kb/european-union-trust-lists.html) (EUTL). By opening an account at [https://secure.echosign.com/public/login](https://secure.echosign.com/public/login), you can both sign documents directly and **send invitations with the documents for foreign researchers to sign**. **If you send the invitation with the document specifying the foreign researcher's email, they can sign it without needing to open an account.** Documents are signed from the application with a certificate included in EUTL.
+>
+> ![Signature with Adobe Acrobat Sign](images/signature_adobe.png)
 >
 > **The Defense Report (Actm deuset nsa) be signed with an electronic signature, especially if any of the members participate by videoconference. A handwritten signature will only be accepted if all members sign by hand on the day of the defense.**
 > 
