@@ -1,12 +1,12 @@
 # Bienvenidos/ Welcome
 
-*Fecha de última actualización: 2025-02-07*
+*Fecha de última actualización: 2025-18-07*
 
 ---
 
 > 📅 **Próxima reunión CAPD / Next CAPD meeting**  
-> **ES:** La próxima reunión de la CAPD será el **11 de julio de 2025**. Fecha límite para recepción de documentación: **9 de julio de 2025**.  
-> **EN:** The next CAPD meeting will take place on **July 11th, 2025**. Deadline for document submission: **July 9th, 2025**.
+> **ES:** La próxima reunión de la CAPD será el **12 de septiembre de 2025**. Fecha límite para recepción de documentación: **10 de septiembre de 2025**.  
+> **EN:** The next CAPD meeting will take place on **September 12th, 2025**. Deadline for document submission: **September 10th, 2025**.
 
 ---
 
