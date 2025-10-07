@@ -1,7 +1,7 @@
 # Thesis submission process
 
 ---
-*Date of last update: 2025-07-09*
+*Date of last update: 2025-10-07*
 
 ## Introduction
 
@@ -72,7 +72,9 @@ Therefore, during **Preliminary Evaluation**, you must also:
 
 ![Deposit request](images/deposit_en.png)
 
-Once the **Preliminary Evaluation** is approved, the doctoral candidate proceeds with the deposit request. If the expert committee and tribunal are well selected, these documents can be prepared in parallel.
+Once the **Preliminary Evaluation** is approved, the doctoral candidate proceeds with the **deposit request**. If the expert committee and tribunal are well selected, these documents can be prepared in parallel.
+
+> ⚠️ The candidate is actually making a deposit REQUEST. **When the candidate and their supervisors submit the DEPOSIT REQUEST in Thesis, the candidate's deadline stops running. The date indicated in Thesis** is actually the deadline to request the deposit. This ensures that the time limit depends solely on the candidate and supervisors, not on CAPD and EID timelines.
 
 The candidate will work iteratively with the expert committee on the thesis document until the final version is ready.
 
@@ -97,7 +99,12 @@ The candidate will work iteratively with the expert committee on the thesis docu
 8. For a **videoconference defense**, each tribunal member (including substitutes) must sign the acceptance form: **`Formulario_99_Acceptance_member_thesis_panel_defense_by_videoconference.docx`**. If not, delete the `Formulario_99_tesis_videoconferencia` folder.
 9. If there is **more than one foreign tribunal member**, the director must complete and sign the funding commitment: **`Formulario_99_cobertura_de_gastos_de_segundo_extranjero_en_el_tribunal.docx`** **even if it is by videoconference**. If not, delete the document.
 
-> **Note:** Be aware that the CAPD **only evaluates** the documentation at its monthly meeting. **The final approval is granted by the EID**, which meets later and has more time to review the documentation, potentially requesting corrections. Once the EID approves the deposit, the doctoral candidate's deadline stops running.
+> **Note:** Be aware that the CAPD **only evaluates** the documentation at its monthly meeting. **The final approval is granted by the EID**, which meets later and has more time to review the documentation, potentially requesting corrections to the deposit request.
+
+> **Important:** Once the deposit request is validated by the **CAPD**, the **EID** reviews all the documentation. If everything is correct:
+> 
+> - The thesis is made available for **public exhibition for 15 calendar days**.
+> - The **proposed tribunal** is sent to the **CAD-TIC** for **formal approval at its next meeting**.
 
 ---
 

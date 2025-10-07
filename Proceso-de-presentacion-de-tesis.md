@@ -1,7 +1,7 @@
 # Proceso de presentación de tesis
 
 ---
-*Fecha de última actualización: 2025-07-09*
+*Fecha de última actualización: 2025-10-07*
 
 ## Introducción
 
@@ -82,7 +82,9 @@ Por tanto, durante la **Evaluación Previa** también se debe completar:
 
 ![Depósito y exposición pública](images/deposit_es.png)
 
-Una vez aprobada la **Evaluación Previa**, el doctorando procede con la solicitud de depósito. Si el comité de expertos y el tribunal están bien seleccionados, estos documentos pueden prepararse en paralelo.
+Una vez aprobada la **Evaluación Previa**, el doctorando procede con la **solicitud de depósito**. Si el comité de expertos y el tribunal están bien seleccionados, estos documentos pueden prepararse en paralelo.
+
+> ⚠️ El alumno lo que en realidad hace es una SOLICITUD de depósito. **Cuando el alumno, y sus directores, cierran la SOLICITUD de depósito en Thesis, deja de correr el tiempo para el alumno. La fecha límite que indica Thesis** es en realidad la fecha límite para solicitar depósito. Esto es para que el límite temporal dependa solo del alumno y tutores y no de los tiempos de la CAPD y la EID.
 
 El candidato trabajará de forma iterativa con el comité de expertos en el documento de tesis hasta obtener la versión final.
 
@@ -107,9 +109,9 @@ El candidato trabajará de forma iterativa con el comité de expertos en el docu
 8. Para una **defensa por videoconferencia**, cada miembro del tribunal (incluyendo suplentes) debe firmar el formulario de aceptación: **`Formulario_99_Acceptance_member_thesis_panel_defense_by_videoconference.docx`**. Si no, y la carpeta `Formulario_99_tesis_videoconferencia`.
 9. Si hay **más de un miembro extranjero en el tribunal**, el director debe completar y firmar el compromiso de financiación: **`Formulario_99_cobertura_de_gastos_de_segundo_extranjero_en_el_tribunal.docx`** **incluso aunque sea por videoconferencia**. Si no, borra el documento.
 
-> **Nota:** Ten en cuenta que la CAPD **solo valora** la documentación en su reunión mensual. **La aprobación definitiva se realiza por la EID**, que se reúne posteriormente y tiene más tiempo para revisar la documentación, pudiendo solicitar correcciones. Una vez la EID apruebe el depósito, el tiempo límite del doctorando deja de correr.
+> **Nota:** Ten en cuenta que la CAPD **solo valora** la documentación en su reunión mensual. **La aprobación definitiva se realiza por la EID**, que se reúne posteriormente y tiene más tiempo para revisar la documentación, pudiendo solicitar correcciones a la solicitud de depósito.
 
-> **Importante:** Una vez el depósito es validado por la **CAPD**, la **EID** revisa toda la documentación. Si todo es correcto:
+> **Importante:** Una vez la solicitud es validada por la **CAPD**, la **EID** revisa toda la documentación. Si todo es correcto:
 > 
 > - La tesis se pone en **exposición pública durante 15 días naturales**.
 > - El **tribunal propuesto** se envía a la **CAD-TIC** para su **aprobación formal en su próxima reunión**.
