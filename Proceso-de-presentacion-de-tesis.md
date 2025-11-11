@@ -75,6 +75,12 @@ Por tanto, durante la **Evaluación Previa** también se recomienda completar:
 8. Completa y firma: **`Formulario_06_propuesta_panel_evaluadores_externos.docx`**. Se requiere un **mínimo de 2** y un máximo de 3 evaluadores externos.
 9. Completa **¡sin firmar!**: **`Formulario_09_propuesta_tribunal_tesis.docx`**.
 
+> ⚠️ Con el fin de facilitaros el proceso en los siguientes pasos tanto a ti como a tus directores, es MUY recomendable que el/la presidente/a y el/la secretario/a del tribunal sean profesores/as de la UPM. Aunque la normativa no lo exige (incluso es posible que no haya nadie de la UPM en el tribunal), si fuera así, todo te resultaría mucho más fácil.
+>
+> La burocracia es muy elevada y complicada para el/la secretario/a del tribunal. Si él/ella o el presidente/a no están familiarizados con las instancias de la UPM, te preguntarán a ti y/o a tus directores, y acabaréis haciendo vosotros con Rectorado trámites económicos y justificativos de la defensa.
+> 
+> Por lo tanto, si solo tenéis 1 miembro de la UPM se aconseja proponerlo como presidente/a. Él/ella podría ayudar al secretario/a (normalmente el/la investigador/a más joven/de menor rango) con los trámites, si no se propone a ningún otro miembro de la UPM.
+
 ---
 
 ## 2) Solicitud de depósito
