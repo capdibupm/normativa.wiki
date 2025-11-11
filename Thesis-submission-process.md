@@ -1,7 +1,7 @@
 # Thesis submission process
 
 ---
-*Date of last update: 2025-10-07*
+*Date of last update: 2025-11-11*
 
 ## Introduction
 
@@ -35,7 +35,7 @@ All information should be sent with a copy to:
 >
 > ![Signature with Adobe Acrobat Sign](images/signature_adobe.png)
 >
-> **The Defense Report (Actm deuset nsa) be signed with an electronic signature, especially if any of the members participate by videoconference. A handwritten signature will only be accepted if all members sign by hand on the day of the defense.**
+> **The Defense Report must be signed with an electronic signature, especially if any of the members participate by videoconference. A handwritten signature will only be accepted if all members sign by hand on the day of the defense.**
 > 
 > Given the high number of foreign experts lacking an electronic signature, this measure will remain in effect until UPM implements an alternative system.
 
@@ -53,6 +53,7 @@ This step is essential to continue with the process. Without the approval of the
 4. If requesting confidentiality in *Thesis*, complete and submit: **`Formulario_03_compromiso de confidencialidad.docx`**. If not, delete the `2_confidencialidad` folder.
 5. **Attach the draft of your thesis**. It has to be the same version you will send to the expert committee.
 6. If applying for a **Doctorado Industrial mention**, **attach a final report** signed by the candidate, the company representative, and the director(s). *(No template available.)* If not, delete the `3_justificacion_doctorado_industrial` folder.
+7. **If applying for an international mention**, complete and submit **`Formulario_07_informe_idoneidad_evaluador_internacional.docx`**. **One document per international reviewer**. If not, delete the `Formulario_07` folder from the `1_formularios_evaluacion_previa` folder.
 
 > Although in theory CAPDs select the external reviewers and tribunal, in practice this does not occurr. You and your supervisors know the experts in your field best, especially given the diversity within our Doctoral Program. **Doctoral candidates and their supervisors are responsible for identifying and contacting suitable experts and tribunal members**.
 
@@ -62,9 +63,14 @@ To streamline the process and avoid deadline issues, during **Preliminary Evalua
 
 Therefore, during **Preliminary Evaluation**, you must also:
 
-7. Complete and sign: **`Formulario_06_propuesta_panel_evaluadores_externos.docx`**.
-8. **If applying for an international mention**, complete and submit **`Formulario_07_informe_idoneidad_evaluador_internacional.docx`**. **One document per international reviewer**. If not, delete the `Formulario_07` folder from the `1_formularios_evaluacion_previa` folder.
+8. Complete and sign: **`Formulario_06_propuesta_panel_evaluadores_externos.docx`**.
 9. Complete **without signing!**: **`Formulario_09_propuesta_tribunal_tesis.docx`**.
+
+> ⚠️ In order to facilitate the process in the following steps for both you and your supervisors, it is HIGHLY recommended that the president and secretary of the committee be UPM professors. Although this is not required by the regulations (it is even possible that there will be no one from the UPM on the committee), if this were the case, everything would be much easier for you.
+>
+> The bureaucracy is very high and complicated for the secretary of the committee. If they or the president are not familiar with the UPM procedures, they will ask you and/or your supervisors, and you will end up having to deal with the Rectorate for financial matters and justifications of the defense procedure.
+>
+> Therefore, if you only have one member from the UPM, it is advisable to propose them as chair. They could help the secretary (usually the youngest/lowest-ranking researcher) with the paperwork if no other member of the UPM is proposed.
 
 ---
 
