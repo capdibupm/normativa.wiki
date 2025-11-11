@@ -1,7 +1,7 @@
 # Proceso de presentación de tesis
 
 ---
-*Fecha de última actualización: 2025-10-07*
+*Fecha de última actualización: 2025-11-11*
 
 ## Introducción
 
@@ -63,6 +63,7 @@ Este paso es imprescindible para poder continuar con el proceso. Sin la aprobaci
 4. Si solicitas confidencialidad en *Thesis*, completa y envía: **`Formulario_03_compromiso de confidencialidad.docx`**. Si no, borra la carpeta `2_confidencialidad`.
 5. Si solicitas la mención de **Doctorado Industrial**, **adjunta un informe final** firmado por el candidato, el representante de la empresa y el/los director/es. *(No existe plantilla.)* Si no, borra la carpeta `3_justificacion_doctorado_industrial`.
 6. **Adjunta el borrador de tu tesis** en la carpeta `borrador_de_tesis`. Ha de ser la misma versión que enviarás al comité de expertos.
+7. **Si optas a mención internacional**, en este punto completa y envía **`Formulario_07_informe_idoneidad_evaluador_internacional.docx`**. Ha de haber **un documento por cada evaluador internacional**. Si no, borra la carpeta `Formulario_07` de la carpeta `1_formularios_evaluacion_previa`.
 
 > Aunque en la teoría las CAPD seleccionan a los evaluadores externos y el tribunal, en la práctica esto no es real. Tú y tus directores conocéis mejor a los expertos en vuestra área que cualquier miembro de la CAPD, especialmente dada la diversidad de nuestro Programa de Doctorado. Por ello, **los doctorandos y sus directores son responsables de identificar y contactar a los expertos y miembros del tribunal**.
 
@@ -70,10 +71,8 @@ Para agilizar el proceso y evitar problemas con los plazos, durante la **Evaluac
 
 > **Nota:** Si no se envía esta información, la Evaluación Previa podría completarse con éxito, pero la Solicitud de **Depósito podría sufrir retrasos** de al menos un mes, comprometiendo las fechas de depósito. La documentación incorrecta tras la Solicitud de Depósito obligará al candidato a esperar a que se celebre la siguiente reunión de la CAPD (aproximadamente mensual). La documentación correcta NO adelanta el proceso -ya que los tiempos los marca la plataforma Thesis y la EID-, pero sí evita retrasos en caso de que esté mal.
 
-Por tanto, durante la **Evaluación Previa** también se debe completar:
-
-7. Completa y firma: **`Formulario_06_propuesta_panel_evaluadores_externos.docx`**. Se requiere un **mínimo de 2** y un máximo de 3 evaluadores externos.
-8. **Si optas a mención internacional**, en este punto completa y envía **`Formulario_07_informe_idoneidad_evaluador_internacional.docx`**. Ha de haber **un documento por cada evaluador internacional**. Si no, borra la carpeta `Formulario_07` de la carpeta `1_formularios_evaluacion_previa`.
+Por tanto, durante la **Evaluación Previa** también se recomienda completar:
+8. Completa y firma: **`Formulario_06_propuesta_panel_evaluadores_externos.docx`**. Se requiere un **mínimo de 2** y un máximo de 3 evaluadores externos.
 9. Completa **¡sin firmar!**: **`Formulario_09_propuesta_tribunal_tesis.docx`**.
 
 ---
