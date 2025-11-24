@@ -1,7 +1,7 @@
 # Codirección
 
 ---
-*Fecha de última actualización: 2025-06-04*
+*Fecha de última actualización: 2025-11-24*
 
 Si quieres añadir un codirector a tu tesis, tú y tu director de tesis debéis tener en cuenta lo siguiente.
 
@@ -31,6 +31,19 @@ En particular hay que prestar atención al punto **"3. PROCEDIMIENTO DE SOLICITU
   - **Autorización expresa para participar en el programa de doctorado emitida por la autoridad responsable de la universidad u organismo o empresa de procedencia del solicitante.** Esto varía con la universidad. Algunas tienen implementado el mecanismo para dar permisos, pero otras, no, y hay dudas, y hay que preguntar. Se han visto casos en que valía la firma del coordinador del programa de doctorado en la universidad origen, o del Vicerrectorado de Investigación.
   
 Si todo ha ido bien, la Comisión Académica del Programa de Doctorado lo incluirá en su próxima reunión. **La CAPDIB solo informa** favorable o desfavorablemente, pero **no toma la decisión** sobre la admisión de nuevos investigadores, ya que se eleva y **lo decide la CAD-TIC** en su próxima reunión.  Puedes consultar las fechas de las reuniones en la [web de la ETSIT](https://www.etsit.upm.es/estudios/doctorado/comite-area-doctoral-tic-comision-doctorado-eid-upm.html).
+
+## Asignar Tutor, Director y cómo solicitar cambio
+Aunque el [**compromiso de supervisión**](https://github.com/capdibupm/normativa/wiki/Compromiso-de-supervision) lo haya firmado el Tutor, y el director, en Thesis se realiza en dos pasos:
+
+   1. Se asigna el Tutor en Thesis. Persona que haya firmado como Tutor en el compromiso de supervisión. El Tutor ha de ser de la UPM, y es la figura que, entre otras cosas, se encarga de guiar al alumno en los trámites administrativos. El Tutor es, además, director.
+   2. Si existe un codirector, una vez éste está dado de alta en el Programa de Doctorado, y una vez se ha asignado el Tutor en Thesis por parte de la CAPD, **será el alumno quién inicie el trámite en Thesis para solicitar una codirección**. **Solo puede haber un codirector**.
+
+### Cambio de codirector o tutor
+El cambio de un **codirector lo solicita el alumno en Thesis**.
+
+El cambio de **tutor NO está implementado en Thesis** y es necesario que se firme una **carta** (no existe plantilla) con las firmas del **tutor saliente, del entrante y del alumno**, solicitando el cambio, para que lo evalúe la CAPD. Envía 📧 el documento firmado al Presidente y Secretario del programa:
+  - Programa de Doctorado en Ingeniería Biomédica: pd.ingbiomed@upm.es
+  - Secretario del programa, Josué Pagán Ortiz: j.pagan@upm.es
 
 ## Solicitud de codirección
 
