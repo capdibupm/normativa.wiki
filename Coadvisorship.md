@@ -1,7 +1,7 @@
 # Co-advisorship
 
 ---
-*Date of last update: 2025-06-04*
+*Date of last update: 2025-11-24*
   
 If you want to add a co-advisor to your thesis, both you and your thesis advisor must consider the following.
 
@@ -31,6 +31,19 @@ In particular, attention should be paid to point **"3. PROCEDIMIENTO DE SOLICITU
 - **Express authorization to participate in the doctoral program issued by the responsible authority of the university, organization, or company from which the applicant originates.** This varies by university. Some have implemented mechanisms to grant permissions, but others do not, leading to uncertainties, and inquiries must be made. There have been cases where the signature of the doctoral program coordinator at its university, or its Vice-Rector for Research.
 
 If everything goes well, the Academic Committee of the Doctoral Program will include it in its next meeting. **CAPDIB only provides** favorable or unfavorable information, but **does not make the decision** regarding the admission of new researchers, as it is elevated and **decided by CAD-TIC** in its next meeting. You can check the meeting dates on the [ETSIT website](https://www.etsit.upm.es/estudios/doctorado/comite-area-doctoral-tic-comision-doctorado-eid-upm.html).
+
+## Assigning a Tutor (Advisor), Director, and how to request a change
+Although the [**supervision agreement**](https://github.com/capdibupm/normativa/wiki/Supervision-commitment-agreement) has been signed by the Tutor and the Director, in Thesis it is done in two steps:
+
+   1. The Tutor is assigned in Thesis. This is the person who has signed as Tutor in the supervision agreement. The Tutor must be from the UPM and is the person who, among other things, is responsible for guiding the student through the administrative procedures. The Tutor is also Director.
+   2. If there is a co-director, once they have been registered in the Doctoral Program, and once the Tutor has been assigned in Thesis by the CAPD, **it will be the student who initiates the procedure in Thesis to request co-direction**. **There can only be one co-director**.
+
+### Change of co-director or tutor
+The change of **co-director is requested by the student in Thesis**.
+
+The change of **Tutor/Advisor is NOT implemented in Thesis** and it is necessary to sign a **letter** (there is no template) with the signatures of the **outgoing supervisor, the incoming supervisor, and the student**, requesting the change, for evaluation by the CAPD. Send 📧 the signed document to the Program Chair and Secretary:
+  - Doctoral Program in Biomedical Engineering: pd.ingbiomed@upm.es
+  - Program Secretary, Josué Pagán Ortiz: j.pagan@upm.es
 
 ## Co-advisorship request
 
