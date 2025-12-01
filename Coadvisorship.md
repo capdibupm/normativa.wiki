@@ -1,7 +1,7 @@
 # Co-advisorship
 
 ---
-*Date of last update: 2025-11-24*
+*Date of last update: 2025-12-01*
   
 If you want to add a co-advisor to your thesis, both you and your thesis advisor must consider the following.
 
@@ -15,8 +15,9 @@ In summary, the UPM regulations indicate the following:
 
 ## Steps for admission as a program professor
 
-1. Access the link to the Thesis-specific form for external individuals to request a Thesis service account: [https://www.upm.es/atencion_usuario/solicitud.upm?peticion=2750](https://www.upm.es/atencion_usuario/solicitud.upm?peticion=2750).
-2. The researcher applicant should fill it out to obtain access to Thesis. Once access is granted, they can submit their admission request through the [**Thesis**](https://www.upm.es/thesis/) platform.
+1. Researchers who wish to be admitted for the program must write to the Coordinator (`pd.ingbiomed@upm.es`) informing them that they wish to join and providing: their **first and last names**, **ID number**, and **email address**.
+2. They will be contacted back and given access to the [Thesis](https://www.upm.es/thesis/) platform to follow the steps.
+3. The applicant researcher fills in the registration form on Thesis [Thesis](https://www.upm.es/thesis/).
 
 ### UPM Regulations for Researcher Admissions
 
