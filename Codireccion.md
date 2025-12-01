@@ -16,7 +16,8 @@ En resumen, lo que indica la normativa UPM es lo siguiente:
 ## Pasos para el alta como profesor del programa
 
 1. El investigador que desee darse de alta en el programa, deberá escribir al Coordinador (`pd.ingbiomed@upm.es`) informado de que quiere darse de alta y dándole: **nombre y apellidos**, **DNI**, **correo electrónico**.
-2. Que el investigador solicitante lo rellene para conseguir así acceso a Thesis. Una vez conseguido podrá formular su solicitud de alta a través de la propia plataforma [**Thesis**](https://www.upm.es/thesis/).
+2. Se le contactará dándole acceso a la plataforma [**Thesis**](https://www.upm.es/thesis/) para seguir los pasos.
+3. El investigador solicitante rellena en Thesis [**Thesis**](https://www.upm.es/thesis/) el formulario de solicitud de alta a través de la propia plataforma.
 
 ### Normativa UPM para altas de investigadores
 
