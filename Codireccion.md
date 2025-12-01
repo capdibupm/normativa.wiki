@@ -1,7 +1,7 @@
 # Codirección
 
 ---
-*Fecha de última actualización: 2025-11-24*
+*Fecha de última actualización: 2025-12-01*
 
 Si quieres añadir un codirector a tu tesis, tú y tu director de tesis debéis tener en cuenta lo siguiente.
 
@@ -15,7 +15,7 @@ En resumen, lo que indica la normativa UPM es lo siguiente:
   
 ## Pasos para el alta como profesor del programa
 
-1. Acceder al enlace del formulario de Thesis específico para que personas externas a la UPM puedan solicitar cuenta de servicios Thesis: [https://www.upm.es/atencion_usuario/solicitud.upm?peticion=2750](https://www.upm.es/atencion_usuario/solicitud.upm?peticion=2750).
+1. El investigador que desee darse de alta en el programa, deberá escribir al Coordinador (`pd.ingbiomed@upm.es`) informado de que quiere darse de alta y dándole: **nombre y apellidos**, **DNI**, **correo electrónico**.
 2. Que el investigador solicitante lo rellene para conseguir así acceso a Thesis. Una vez conseguido podrá formular su solicitud de alta a través de la propia plataforma [**Thesis**](https://www.upm.es/thesis/).
 
 ### Normativa UPM para altas de investigadores
