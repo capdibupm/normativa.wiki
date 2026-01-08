@@ -1,15 +1,15 @@
 # Bienvenidos/ Welcome
 
-*Fecha de última actualización: 2025-11-26*
+*Fecha de última actualización: 2026-01-08*
 
 ---
 
 > **Próxima reunión CAPD / Next CAPD meeting**  
-> 📅 **ES:** La próxima reunión de la CAPD será el **12 de diciembre de 2025**. Fecha límite para recepción de documentación: **10 de diciembre de 2025**.  
+> 📅 **ES:** La próxima reunión de la CAPD será el **22 de enero de 2026**. Fecha límite para recepción de documentación: **10 de diciembre de 2025**.  
 > La CAPD se reúne una vez al mes y en esta página y por correo solemos avisar de cuando va a ser la siguiente. No existe un calendario de reuniones preestablecido y suele ser en fechas muy próximas a las fechas límite de entrega de documentación de la **CAD-TIC** cuyo calendario puedes consultar en la [web de la ETSIT](https://www.etsit.upm.es/estudios/doctorado/comite-area-doctoral-tic-comision-doctorado-eid-upm.html).
 >
 >
-> 📅 **EN:** The next CAPD meeting will take place on **December 12th, 2025**. Deadline for document submission: **December 10th, 2025**.
+> 📅 **EN:** The next CAPD meeting will take place on **January 22th, 2026**. Deadline for document submission: **December 10th, 2025**.
 > The CAPD meets once a month and we usually announce the next meeting date on this page and by email. There is no pre-established meeting calendar and it is usually on dates very close to the document submission deadlines of the **CAD-TIC**, whose calendar you can check on the [ETSIT website](https://www.etsit.upm.es/estudios/doctorado/comite-area-doctoral-tic-comision-doctorado-eid-upm.html).
 
 ---
