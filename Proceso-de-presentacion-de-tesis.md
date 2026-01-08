@@ -1,7 +1,7 @@
 # Proceso de presentación de tesis
 
 ---
-*Fecha de última actualización: 2025-11-11*
+*Fecha de última actualización: 2026-01-08*
 
 ## Introducción
 
@@ -139,10 +139,10 @@ Transcurrido este período, se podrá proceder a la defensa. Recomendamos que **
     - **Documento de actividades formativas**: **`solicitud_y_documento_de_actividades_formativas_DIB.docx`**. Según normativa, no supone un criterio de evaluación, pero complementa la información sobre la formación del doctorando.
 2. Para publicitar la defensa, el **candidato y sus directores** deben completar y enviar el **cartel de defensa** a la secretaría administrativa de la ETSIT a: `negociado.doctorado.etsit@upm.es`.  
   Si la defensa es **online**, se proporcionará el enlace público para la videoconferencia. Se adjunta una plantilla para el cartel (**`1_cartel_lectura_tesis_plantilla_capdib.docx`**) que contiene la información mínima requerida (aunque no existe plantilla oficial).
-3. Antes de la defensa, y para **acelerar los pasos posteriores, el candidato debe completar su perfil** en **Teseo** en la web del Ministerio.  
-  Consulta **`Teseo-procedimiento-de-tramitacion.pdf`** para conocer el procedimiento. Una vez cumplimentado y tras la defensa y la apertura de sobres de *Cum Laude*, la secretaría administrativa de la CAPD introducirá la calificación final en Teseo. **Si no rellenas los datos bien y a tiempo, la expedición de tu título se retrasará.**
+3. (⚠️ **MENSAJE TEMPORAL: EL PROCEDIMIENTO CON TESEO ESTÁ EN PROCESO DE CAMBIO. CUANDO SE TENGA MÁS INFORMACIÓN SE ACTUALIZARÁ ESTE PÁRRAFO. DE MOMENTO QUEDA OBSOLETO Y LOS ALUMNOS NO TIENEN QUE HACER NADA.**) ~~Antes de la defensa, y para **acelerar los pasos posteriores, el candidato debe completar su perfil** en **Teseo** en la web del Ministerio.~~  
+  ~~Consulta **`Teseo-procedimiento-de-tramitacion.pdf`** para conocer el procedimiento. Una vez cumplimentado y tras la defensa y la apertura de sobres de *Cum Laude*, la secretaría administrativa de la CAPD introducirá la calificación final en Teseo. **Si no rellenas los datos bien y a tiempo, la expedición de tu título se retrasará.**~~
 
-    > **¡Atención!** El departamento que hay que poner es: **Departamento de Tecnología Fotónica y Bioingeniería**.
+    > ~~**¡Atención!** El departamento que hay que poner es: **Departamento de Tecnología Fotónica y Bioingeniería**.~~
 
 > **Importante:** Aunque hayan pasado los 15 días de exposición pública, **no podrás defender tu tesis hasta que la CAD-TIC haya aprobado el tribunal y autorizado la defensa en reunión formal**. Si no hay incidencias (lo normal es que no haya), la defensa podrá programarse tras la siguiente reunión. Recibirás un correo electrónico confirmando la autorización de defensa y el tribunal. Ten cuidado con las fechas, no la pongas muy cerca de la reunión de la CAD-TIC, ya que si hay algún problema con el tribunal, tendrás que esperar a la siguiente reunión para poder defenderla. Recuerda que el calendario de reuniones de la CAD-TIC está disponible en la [web de la ETSIT](https://www.etsit.upm.es/estudios/doctorado/comite-area-doctoral-tic-comision-doctorado-eid-upm.html).
 
