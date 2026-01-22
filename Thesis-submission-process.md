@@ -70,7 +70,10 @@ Therefore, during **Preliminary Evaluation**, you must also:
 >
 > The bureaucracy is very high and complicated for the secretary of the committee. If they or the president are not familiar with the UPM procedures, they will ask you and/or your supervisors, and you will end up having to deal with the Rectorate for financial matters and justifications of the defense procedure.
 >
-> Therefore, if you only have one member from the UPM, it is advisable to propose them as chair. They could help the secretary (usually the youngest/lowest-ranking researcher) with the paperwork if no other member of the UPM is proposed.
+> Therefore, if you only have one member from the UPM, it is advisable to propose them as secretary to take care of the bureaucratic procedures, which are neither few nor simple. As president, it is advisable to propose the member with the highest rank from among the remaining members.
+> 
+> All of this will facilitate the proposal of the tribunal by the CAPDIB and its acceptance by the EID.
+
 
 ---
 
