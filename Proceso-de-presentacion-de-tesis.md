@@ -79,7 +79,9 @@ Por tanto, durante la **Evaluación Previa** también se recomienda completar:
 >
 > La burocracia es muy elevada y complicada para el/la secretario/a del tribunal. Si él/ella o el presidente/a no están familiarizados con las instancias de la UPM, te preguntarán a ti y/o a tus directores, y acabaréis haciendo vosotros con Rectorado trámites económicos y justificativos de la defensa.
 > 
-> Por lo tanto, si solo tenéis 1 miembro de la UPM se aconseja proponerlo como presidente/a. Él/ella podría ayudar al secretario/a (normalmente el/la investigador/a más joven/de menor rango) con los trámites, si no se propone a ningún otro miembro de la UPM.
+> Por lo tanto, si solo tenéis 1 miembro de la UPM se aconseja proponerlo como secretario/a para que se encargue de los trámites burocráticos, que no son pocos ni sencillos. Como presidente, se aconseja proponer al miembro de los restantes que tenga mayor rango.
+> 
+> Todo esto facilitará la propuesta de tribunal por parte de la CAPDIB y la aceptación por parte de la EID.
 
 ---
 
