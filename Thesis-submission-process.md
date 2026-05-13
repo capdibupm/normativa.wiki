@@ -1,7 +1,7 @@
 # Thesis submission process
 
 ---
-*Date of last update: 2026-01-08*
+*Date of last update: 2026-05-13*
 
 ## Introduction
 
@@ -26,18 +26,22 @@ All information should be sent with a copy to:
 - **Doctoral Program in Biomedical Engineering:** `pd.ingbiomed@upm.es`
 - **Program Secretary, Josué Pagán Ortiz:** `j.pagan@upm.es`
 
-> **Warning!** Both the panel proposal and the suitability reports must be electronically signed whenever possible. This is mandatory for residents in Spain and for foreign residents who have an electronic signature. 
+> **Warning! Signature of foreign researchers/experts without a local e-signature:**
 >
-> In the case that a resident abroad does not have an electronic signature, the electronic signature system valid in his/her country will be accepted as long as it is an advanced electronic signature system **recognized by the European Union**. Many countries have electronic signature systems valid for official documents. Some of the electronic signature systems recognized in the European Union are, for example:
->  - [YOUSIGN](https://yousign.com/): https://yousign.com/
->  - [DOCUSIGN](https://www.docusign.com/): https://www.docusign.com/
-> - [Adobe Acrobat Sign](https://acrobat.adobe.com/es/es/sign.html) using a certificate issued by a provider included in the [EU Trust List of Adobe](https://helpx.adobe.com/es/document-cloud/kb/european-union-trust-lists.html) (EUTL). By opening an account at [https://secure.echosign.com/public/login](https://secure.echosign.com/public/login), you can both sign documents directly and **send invitations with the documents for foreign researchers to sign**. **If you send the invitation with the document specifying the foreign researcher's email, they can sign it without needing to open an account.** Documents are signed from the application with a certificate included in EUTL.
+> For signing official UPM documents when a foreign signer does not have an electronic signature, the recommendation is:
 >
-> ![Signature with Adobe Acrobat Sign](images/signature_adobe.png)
+> - **Documents requiring mixed signatures** (defense minutes, agreements, or any document combining signatures): use [YOUSIGN](https://yousign.com/), because it supports mixed signing flows and uses **PAdES**, compliant with **eIDAS**. To avoid workflow issues, the **first signature should be from the foreign signer**. The signing invitation can be sent by any person (preferably UPM). The free plan includes **2 invitations/month**.
+> - **Documents requiring an individual foreign signature** (suitability reports for panel proposals, expert reports, or similar): use [Adobe Acrobat Sign](https://acrobat.adobe.com/es/es/sign.html) via invitation. Adobe uses **PAdES (ETSI EN 319142)** by default to comply with eIDAS.
+> - **If no YOUSIGN invitations are available** and Adobe must be used for mixed-signature documents (e.g., defense minutes): sign **two documents**: one with all Spanish electronic signatures and another one with the foreign signer's individual Adobe signature.
 >
-> **The Defense Report must be signed with an electronic signature, especially if any of the members participate by videoconference. A handwritten signature will only be accepted if all members sign by hand on the day of the defense.**
-> 
-> Given the high number of foreign experts lacking an electronic signature, this measure will remain in effect until UPM implements an alternative system.
+> **Who performs each step:**
+>
+> - **UPM staff/faculty (supervisors, program office, or managing person):** choose the platform based on document type, prepare the final PDF, send the signing invitation (YOUSIGN/Adobe), enforce signing order (foreign signer first in mixed-signature workflows), and collect/archive the signed files.
+> - **Foreign researcher/expert signer:** receives the invitation by email, reviews the document, signs electronically in the requested platform, and confirms completion.
+>
+> **Mixing handwritten and electronic signatures in the same document is not allowed.** For defense minutes, handwritten signatures are only accepted if **all** panel members attend in person and sign by hand on the day of the defense.
+>
+> Official EID visual guide (attached): [2026-05-06-firma-electronica-extranjeros-yousign-adobe.pdf](2026-05-06-firma-electronica-extranjeros-yousign-adobe.pdf). Direct download: [Download PDF directly](https://raw.githubusercontent.com/capdibupm/normativa.wiki/master/2026-05-06-firma-electronica-extranjeros-yousign-adobe.pdf).
 
 ---
 

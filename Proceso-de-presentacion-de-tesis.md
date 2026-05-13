@@ -1,7 +1,7 @@
 # Proceso de presentación de tesis
 
 ---
-*Fecha de última actualización: 2026-01-08*
+*Fecha de última actualización: 2026-05-13*
 
 ## Introducción
 
@@ -26,18 +26,22 @@ Toda la información debe enviarse con copia a:
 - **Programa de Doctorado en Ingeniería Biomédica:** `pd.ingbiomed@upm.es`
 - **Secretario del programa, Josué Pagán Ortiz:** `j.pagan@upm.es`
 
-> **¡Atención!** Los miembros del tribunal y expertos externos deben usar firma electrónica siempre que sea posible. **Es obligatoria para los residentes en España y para aquellos extranjeros que dispongan de ella**.
-> 
-> En caso de que un residente en el extranjero no cuente con firma electrónica, se aceptará el sistema de firma electrónica válido en su país siempre que sea un sistema de firma electrónica avanzada **reconocido por la Unión Europea**. Muchos países tienen sistemas de firma electrónica válidos para documentos oficiales. Alguno de los sistemas de firma electrónica reconocidos en la Unión Europea como, por ejemplo:
->  - [YOUSIGN](https://yousign.com/): https://yousign.com/
->  - [DOCUSIGN](https://www.docusign.com/): https://www.docusign.com/
->  - [Adobe Acrobat Sign](https://acrobat.adobe.com/es/es/sign.html) mediante un certificado emitido por un proveedor incluido en la [lista de confianza de la UE de Adobe](https://helpx.adobe.com/es/document-cloud/kb/european-union-trust-lists.html) (EUTL). Al abrir una cuenta en [https://secure.echosign.com/public/login](https://secure.echosign.com/public/login) se puede tanto firmar documentos directamente como **enviar invitaciones con los documentos para que los investigadores extranjeros puedan firmar**. **Si se envía la invitación con el documento especificando el correo del investigador extranjero, éste puede firmarlo sin necesidad de abrir cuenta.** Desde la aplicación se firman los documentos con un certificado incluido en EUTL.
+> **¡Atención! Firma de investigadores/as y expertos/as extranjeros/as sin firma electrónica:**
 >
-> ![Firma con Adobe Acrobat Sign](images/signature_adobe.png)
-> 
-> **El Acta de Defensa debe de firmarse con firma electrónica, especialmente si alguno de los miembros participa por videoconferencia. Solo se admitirá firma manuscrita si todos firman de forma manuscrita el día de la defensa.**
-> 
-> Debido al elevado número de expertos extranjeros sin firma electrónica, esta medida se mantendrá hasta que la UPM implemente un sistema alternativo para ellos.
+> Para firmar documentos oficiales UPM cuando una persona extranjera no disponga de firma electrónica, se recomienda:
+>
+> - **Documentos con firmas mixtas** (actas de defensa, convenios o cualquier documento donde se mezclen firmas): usar [YOUSIGN](https://yousign.com/), ya que permite combinar firmas y usa formato **PAdES**, conforme al reglamento **eIDAS**. Para evitar incidencias, se recomienda que **la primera firma sea la de la persona extranjera**. La invitación de firma puede enviarla cualquier persona (preferiblemente UPM). Con el plan gratuito, YOUSIGN permite **2 invitaciones/mes**.
+> - **Documentos con firma individual de persona extranjera** (informes de idoneidad, informes de expertos u otros casos equivalentes): usar [Adobe Acrobat Sign](https://acrobat.adobe.com/es/es/sign.html) mediante invitación. Adobe utiliza formato **PAdES (ETSI EN 319142)** para cumplir eIDAS.
+> - **Si no hay invitaciones disponibles en YOUSIGN** y se necesita Adobe para documentos con firmas mezcladas (por ejemplo, acta de defensa): firmar **dos documentos**: uno con todas las firmas electrónicas españolas y otro con la firma Adobe individual de la persona extranjera.
+>
+> **Quién hace cada paso:**
+>
+> - **Profesorado/UPM (dirección, secretaría del programa, o persona gestora):** elige la plataforma según el tipo de documento, prepara el PDF final, envía la invitación de firma (YOUSIGN/Adobe), controla el orden de firma (primero la persona extranjera cuando haya firmas mixtas) y recopila/archiva los documentos firmados.
+> - **Investigador/a o experto/a extranjero/a:** recibe la invitación por correo, revisa el documento, firma electrónicamente en la plataforma indicada y confirma la finalización.
+>
+> **No se admite la mezcla de firma manuscrita y firma electrónica en un mismo documento.** En actas de defensa, la firma manuscrita solo se admitirá si **todos** los miembros del tribunal asisten presencialmente y firman en ese formato el día de la defensa.
+>
+> Guía visual oficial EID (adjunta): [2026-05-06-firma-electronica-extranjeros-yousign-adobe.pdf](2026-05-06-firma-electronica-extranjeros-yousign-adobe.pdf). Descarga directa: [Descargar PDF directamente](https://raw.githubusercontent.com/capdibupm/normativa.wiki/master/2026-05-06-firma-electronica-extranjeros-yousign-adobe.pdf).
 
 ---
 
