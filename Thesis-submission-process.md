@@ -41,7 +41,7 @@ All information should be sent with a copy to:
 >
 > **Mixing handwritten and electronic signatures in the same document is not allowed.** For defense minutes, handwritten signatures are only accepted if **all** panel members attend in person and sign by hand on the day of the defense.
 >
-> Official EID visual guide (attached): [2026-05-06-firma-electronica-extranjeros-yousign-adobe.pdf](2026-05-06-firma-electronica-extranjeros-yousign-adobe.pdf). Direct download: [Download PDF directly](https://raw.githubusercontent.com/capdibupm/normativa.wiki/master/2026-05-06-firma-electronica-extranjeros-yousign-adobe.pdf).
+> Official EID visual guide (attached): [2026-05-06-firma-electronica-extranjeros-yousign-adobe.pdf](2026-05-06-firma-electronica-extranjeros-yousign-adobe.pdf).
 
 ---
 
