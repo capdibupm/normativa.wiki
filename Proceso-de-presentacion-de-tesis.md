@@ -41,7 +41,7 @@ Toda la información debe enviarse con copia a:
 >
 > **No se admite la mezcla de firma manuscrita y firma electrónica en un mismo documento.** En actas de defensa, la firma manuscrita solo se admitirá si **todos** los miembros del tribunal asisten presencialmente y firman en ese formato el día de la defensa.
 >
-> Guía visual oficial EID (adjunta): [2026-05-06-firma-electronica-extranjeros-yousign-adobe.pdf](2026-05-06-firma-electronica-extranjeros-yousign-adobe.pdf). Descarga directa: [Descargar PDF directamente](https://raw.githubusercontent.com/capdibupm/normativa.wiki/master/2026-05-06-firma-electronica-extranjeros-yousign-adobe.pdf).
+> Guía visual oficial EID (adjunta): [2026-05-06-firma-electronica-extranjeros-yousign-adobe.pdf](2026-05-06-firma-electronica-extranjeros-yousign-adobe.pdf).
 
 ---
 
