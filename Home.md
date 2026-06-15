@@ -1,6 +1,6 @@
 # Bienvenidos/ Welcome
 
-*Fecha de última actualización: 2026-03-30*
+*Fecha de última actualización: 2026-06-15*
 
 ---
 
