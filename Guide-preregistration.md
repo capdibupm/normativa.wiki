@@ -19,7 +19,7 @@ Here is a summary of the most important terms you should know for the pre-regist
 
 | Term | What does it mean? |
 |--------|------------------|
-| **Pre-registration** | Formal application to start PhD studies. Done online in [Helios](https://www.upm.es/helios). |
+| **Pre-registration** | Formal application to start PhD studies. Done online in [Portal de Tramites](https://www.upm.es/tramites). |
 | **Admission** | Approval by the academic committee of the program (CAPD) for your entry into the PhD program. |
 | **Pre-admission** | Early approval to manage visas, scholarships, or other procedures, **before** final admission. |
 | **Part-time admission** | Mode designed for those balancing studies with work. |
@@ -33,7 +33,7 @@ Here is a summary of the most important terms you should know for the pre-regist
 
 ### ✅ Regular admission period
 
-- Applications via [Helios](https://www.upm.es/helios): **according to the [official UPM calendar](https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/informacion)**.
+- Applications via [Portal de Tramites](https://www.upm.es/tramites): **according to the [official UPM calendar](https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/informacion)**.
 - 🗓️ **Until early July**: publication of the provisional admission list (including pre-admitted and part-time candidates, if applicable).
 - ⏳ 5 working days to submit appeals.
 - 📌 **Before the end of July**: publication of the final admission list.
@@ -64,13 +64,13 @@ Students may be admitted **outside the regular period**, provided there are avai
 
 As mentioned earlier, you will need a **letter of support for pre-admission**, signed by a faculty member from the program, in order to request **official admission**.  
 **This letter is a mandatory requirement to be accepted into the doctoral program.**  
-The signed letter must be uploaded to the [Helios UPM](https://www.upm.es/helios) application platform.
+The signed letter must be uploaded to the [Portal de Tramites](https://www.upm.es/tramites) application platform.
 
 ### 📝 Steps to obtain the support letter
 
 1️⃣ Contact your potential supervisor so they can download :arrow_down: and unzip the file [**`admission.zip`**](https://github.com/capdibupm/normativa/blob/main/admission.zip).  
 2️⃣ Your supervisor must complete and sign the form :pencil:.  
-3️⃣ Upload the signed document to the [Helios UPM](https://www.upm.es/helios) pre-admission platform.
+3️⃣ Upload the signed document to the [Portal de Tramites](https://www.upm.es/tramites) pre-admission platform.
 
 ---
 
