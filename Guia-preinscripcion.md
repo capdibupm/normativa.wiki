@@ -1,7 +1,7 @@
 # 🎓 Guía rápida de preinscripción al doctorado
 
 ---
-*Fecha de última actualización: 2025-06-25*
+*Fecha de última actualización: 2026-06-19*
 
 ¿Eres un estudiante interesado en realizar un doctorado en el programa de **Ingeniería Biomédica**? Si es así, echa un vistazo a esta guía rápida.
 
@@ -19,7 +19,7 @@ Aquí tienes un resumen de los términos más importantes que debes conocer para
 
 | Término | ¿Qué significa? |
 |--------|------------------|
-| **Preinscripción** | Solicitud formal para iniciar estudios de doctorado. Se hace online en [Helios](https://www.upm.es/helios). |
+| **Preinscripción** | Solicitud formal para iniciar estudios de doctorado. Se hace online en [el Portal de Tramites](https://www.upm.es/tramites). |
 | **Admisión** | Aprobación por parte de la comisión académica del programa (CAPD) de tu entrada al doctorado. |
 | **Preadmisión** | Aprobación anticipada para gestionar visados, becas u otros trámites, **antes** de la admisión definitiva. |
 | **Admisión a tiempo parcial** | Modalidad pensada para quienes compaginan los estudios con trabajo. |
@@ -32,7 +32,7 @@ Aquí tienes un resumen de los términos más importantes que debes conocer para
 
 ### ✅ Periodo ordinario de admisión
 
-- Solicitud por [Helios](https://www.upm.es/helios): **según fechas del [calendario oficial UPM](https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/informacion)**.
+- Solicitud por [el Portal de Tramites](https://www.upm.es/tramites): **según fechas del [calendario oficial UPM](https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/informacion)**.
 - 🗓️ **Hasta inicios de julio**: publicación de lista provisional de admitidos (con preadmitidos y tiempo parcial, si aplica).
 - ⏳ 5 días hábiles para presentar alegaciones.
 - 📌 **Antes del fin de julio**: publicación de lista definitiva.
@@ -61,13 +61,13 @@ Se puede admitir a estudiantes **fuera del plazo ordinario**, si hay vacantes y 
 
 ## 📄 Carta de apoyo a la preinscripción
 
-Como te decíamos anteriormente, necesitarás una **carta de apoyo a la preinscripción** firmada por un/a profesor/a del programa para solicitar la **admisión** al mismo. **Esta carta es un requisito imprescindible para ser aceptado en el programa de doctorado.** La carta deberás subirla firmada a la plataforma de preinscripción del programa [Helios UPM](https://www.upm.es/helios).
+Como te decíamos anteriormente, necesitarás una **carta de apoyo a la preinscripción** firmada por un/a profesor/a del programa para solicitar la **admisión** al mismo. **Esta carta es un requisito imprescindible para ser aceptado en el programa de doctorado.** La carta deberás subirla firmada a la plataforma de preinscripción del programa al [Portal de Tramites](https://www.upm.es/tramites).
 
 ### 📝 Pasos para obtener la carta de apoyo
 
 1️⃣ Escribe a tu profesor de contacto para que descargue :arrow_down: y descomprima el archivo [**`admission.zip`**](https://github.com/capdibupm/normativa/blob/main/admission.zip).  
 2️⃣ Tu profesor ha de rellenarlo y firmarlo :pencil:.  
-3️⃣ Adjunta el documento firmado a la plataforma de preinscripción [Helios UPM](https://www.upm.es/helios).
+3️⃣ Adjunta el documento firmado a la plataforma de preinscripción, el [Portal de Tramites](https://www.upm.es/tramites).
 
 
 ---
