@@ -100,7 +100,13 @@ The candidate will work iteratively with the expert committee on the thesis docu
 > - Do not forget to include the affiliation and position of the directors.
 > - Do not include the program code, *i.e.* do not put `09E7`, nor the acronym **DIB**, but rather **Doctorado en Ingeniería Biomédica**, or in English **Doctoral Degree in Biomedical Engineering**.
 > 
-> If there is any mistake that the EID notices **on the cover pages**, you will have to make an *Erratum* for **only the cover pages**, which will be uploaded to the Thesis platform.
+> If there is any mistake that the EID notices **in the first 3 pages**, you will have to prepare an **Erratum**, which will be uploaded to the Thesis platform.
+>
+> This Erratum appears in **Thesis** and **does not go through CAPD**. You must enter the **"Fe de erratas"** section and, within it, **"Corrección de portada"**. Make sure it is **"Corrección de portada"**, because this procedure **does not require CAPD signature**.
+>
+> The general thesis document remains as deposited (with the error), and the **UPM Digital Archive** merges both documents when they receive them.
+
+![Erratum - cover correction](images/fe_de_erratas_portada.jpeg)
 
 1. **Initiate the process in [Thesis](https://www.upm.es/thesis/).**
 2. Complete, sign, and submit: **`Formulario_05_declaracion_autoria.docx`**.
@@ -116,14 +122,14 @@ The candidate will work iteratively with the expert committee on the thesis docu
 
 > **Important:** Once the deposit request is validated by the **CAPD**, the **EID** reviews all the documentation. If everything is correct:
 > 
-> - The thesis is made available for **public exhibition for 15 calendar days**.
+> - The thesis is made available for **public exhibition for 15 calendar days**. **August is also counted as a valid period** for public exhibition.
 > - The **proposed tribunal** is sent to the **CAD-TIC** for **formal approval at its next meeting**.
 
 ---
 
 ## 3) Defense
 
-After the thesis deposit is accepted, the thesis will be publicly available for **15 days** at:  
+After the thesis deposit is accepted, the thesis will be publicly available for **15 days** (including August, which is counted as valid for public exhibition) at:  
 [UPM Thesis Deposits](https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/Tesis/TesisDeposito)
 
 After this period, the defense can proceed. We recommend that **students and supervisors coordinate a defense date with the tribunal in advance** to avoid unnecessary delays.
@@ -142,7 +148,7 @@ After this period, the defense can proceed. We recommend that **students and sup
 
     > ~~**Warning!** The department you have to select in the platform is: **Departamento de Tecnología Fotónica y Bioingeniería**.~~
 
-> **Important:** Even if the 15 days of public exposition have passed, **you will not be able to defend your thesis until the CAD-TIC has approved the tribunal and authorized the defense in a formal meeting**. If there are no incidents (normally there are none), the defense can be scheduled after the next meeting. You will receive an email confirming the defense authorization and the panel. Be careful with the dates, do not put it too close to the CAD-TIC meeting, because if there is any problem with the tribunal, you will have to wait for the next meeting to be able to defend it. Remember that the CAD-TIC meeting schedule is available on the [ETSIT website](https://www.etsit.upm.es/estudios/doctorado/comite-area-doctoral-tic-comision-doctorado-eid-upm.html).
+> **Important:** Even if the 15 days of public exposition have passed (**August also counts**), **you will not be able to defend your thesis until the CAD-TIC has approved the tribunal and authorized the defense in a formal meeting**. If there are no incidents (normally there are none), the defense can be scheduled after the next meeting. You will receive an email confirming the defense authorization and the panel. Be careful with the dates, do not put it too close to the CAD-TIC meeting, because if there is any problem with the tribunal, you will have to wait for the next meeting to be able to defend it. Remember that the CAD-TIC meeting schedule is available on the [ETSIT website](https://www.etsit.upm.es/estudios/doctorado/comite-area-doctoral-tic-comision-doctorado-eid-upm.html).
 
 ---
 

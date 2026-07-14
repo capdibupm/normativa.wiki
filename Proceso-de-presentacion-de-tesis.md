@@ -50,7 +50,7 @@ Toda la información debe enviarse con copia a:
 | Paso | Duración estimada | Observaciones |
 |------|-------------------|----------------|
 | Evaluación previa (CAPD) | 1–4 semanas | Depende de la próxima reunión |
-| Revisión EID + exposición pública | 2 semanas + 15 días | Exposición no es inmediata |
+| Revisión EID + exposición pública | 2 semanas + 15 días | Exposición no es inmediata. Agosto cuenta como hábil |
 | Aprobación tribunal + defensa (CAD-TIC) | 1–3 semanas | Requiere nueva reunión CAD-TIC |
 
 ---
@@ -108,7 +108,13 @@ El candidato trabajará de forma iterativa con el comité de expertos en el docu
 > - No se debe olvidar incluir la filiación y posición de los directores.
 > - No hay que incluir en el nombre del programa de doctorado el código de éste, *i.e.* no poner `09E7`, ni el acrónimo **DIB** sino **Doctorado en Ingeniería Biomédica**, o en inglés **Doctoral Degree in Biomedical Engineering**.
 >
-> Si hay algún fallo que note la EID **en la portada**, os hará realizar una Fé de Erratas, de **solo la portada**, que se subirá a la plataforma Thesis.
+> Si hay algún fallo que note la EID **en las 3 primeras hojas**, os hará realizar una **Fe de Erratas** que se subirá a la plataforma Thesis.
+>
+> Esta Fe de Erratas aparece en **Thesis** y **no pasa por CAPD**. Hay que entrar en el apartado **"Fe de erratas"** y, dentro de este, en **"Corrección de portada"**. Fíjate en que sea **"Corrección de portada"**, porque ese trámite **no requiere la firma de la CAPD**.
+>
+> El documento general se queda como está depositado (con el error), y el **Archivo Digital de la UPM** une los documentos cuando le lleguen.
+
+![Fe de erratas - corrección de portada](images/fe_de_erratas_portada.jpeg)
 
 1. **Inicia el proceso en [Thesis](https://www.upm.es/thesis/).**
 2. Completa, firma y envía: **`Formulario_05_declaracion_autoria.docx`**.
@@ -124,14 +130,14 @@ El candidato trabajará de forma iterativa con el comité de expertos en el docu
 
 > **Importante:** Una vez la solicitud es validada por la **CAPD**, la **EID** revisa toda la documentación. Si todo es correcto:
 > 
-> - La tesis se pone en **exposición pública durante 15 días naturales**.
+> - La tesis se pone en **exposición pública durante 15 días naturales**. **Agosto sí cuenta como hábil** a efectos de exposición pública.
 > - El **tribunal propuesto** se envía a la **CAD-TIC** para su **aprobación formal en su próxima reunión**.
 
 ---
 
 ## 3) Defensa
 
-Después de que se acepte el depósito de la tesis, esta se publicará durante **15 días** en:  
+Después de que se acepte el depósito de la tesis, esta se publicará durante **15 días** (incluido agosto, que cuenta como hábil para exposición pública) en:  
 [Depósitos de Tesis UPM](https://www.upm.es/Estudiantes/Estudios_Titulaciones/Estudios_Doctorado/Tesis/TesisDeposito)
 
 Transcurrido este período, se podrá proceder a la defensa. Recomendamos que **los estudiantes y sus directores que coordinen una fecha de defensa con el tribunal de antemano** para evitar retrasos innecesarios.
@@ -150,7 +156,7 @@ Transcurrido este período, se podrá proceder a la defensa. Recomendamos que **
 
     > ~~**¡Atención!** El departamento que hay que poner es: **Departamento de Tecnología Fotónica y Bioingeniería**.~~
 
-> **Importante:** Aunque hayan pasado los 15 días de exposición pública, **no podrás defender tu tesis hasta que la CAD-TIC haya aprobado el tribunal y autorizado la defensa en reunión formal**. Si no hay incidencias (lo normal es que no haya), la defensa podrá programarse tras la siguiente reunión. Recibirás un correo electrónico confirmando la autorización de defensa y el tribunal. Ten cuidado con las fechas, no la pongas muy cerca de la reunión de la CAD-TIC, ya que si hay algún problema con el tribunal, tendrás que esperar a la siguiente reunión para poder defenderla. Recuerda que el calendario de reuniones de la CAD-TIC está disponible en la [web de la ETSIT](https://www.etsit.upm.es/estudios/doctorado/comite-area-doctoral-tic-comision-doctorado-eid-upm.html).
+> **Importante:** Aunque hayan pasado los 15 días de exposición pública (**agosto también cuenta**), **no podrás defender tu tesis hasta que la CAD-TIC haya aprobado el tribunal y autorizado la defensa en reunión formal**. Si no hay incidencias (lo normal es que no haya), la defensa podrá programarse tras la siguiente reunión. Recibirás un correo electrónico confirmando la autorización de defensa y el tribunal. Ten cuidado con las fechas, no la pongas muy cerca de la reunión de la CAD-TIC, ya que si hay algún problema con el tribunal, tendrás que esperar a la siguiente reunión para poder defenderla. Recuerda que el calendario de reuniones de la CAD-TIC está disponible en la [web de la ETSIT](https://www.etsit.upm.es/estudios/doctorado/comite-area-doctoral-tic-comision-doctorado-eid-upm.html).
 
 ---
 
