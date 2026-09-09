@@ -1,7 +1,7 @@
 # 🎓 Guía rápida de preinscripción al doctorado
 
 ---
-*Fecha de última actualización: 2026-06-19*
+*Fecha de última actualización: 2026-09-09*
 
 ¿Eres un estudiante interesado en realizar un doctorado en el programa de **Ingeniería Biomédica**? Si es así, echa un vistazo a esta guía rápida.
 
@@ -56,6 +56,27 @@ Se puede admitir a estudiantes **fuera del plazo ordinario**, si hay vacantes y 
 - Una **preadmisión** solo indica que cumples requisitos, pero **no garantiza** tu plaza. Es útil para trámites de becas o visado.
 - La **admisión condicionada** permite iniciar el trámite aunque aún no tengas el título oficial de máster. Cuando lo tengas, deberás **acreditarlo escribiendo a** `doctorado@upm.es` para poder hacer la automatrícula.
 - La fecha oficial de inicio que aparezca en tu carta de admisión (1 de octubre, o 1 de marzo) **marca el comienzo del cómputo del tiempo del doctorado**.
+
+### 🛂 Estudiantes extracomunitarios: nuevo visado de investigación (RIN)
+
+> [!WARNING]
+> **Cambio importante a partir del 10 de agosto de 2026.** Si necesitas visado para venir a España, **ya no debes tramitar un visado de estancia por estudios**.
+
+Conforme al Marco Español de Cualificaciones para la Educación Superior (MECES), quienes cursen un doctorado en España **son considerados investigadores** y les resulta de aplicación el artículo 72 de la Ley 14/2013, de 27 de septiembre, de apoyo a los emprendedores y su internacionalización. Por tanto, los doctorandos **dejan de tener la consideración de estudiantes a efectos de visado**.
+
+Qué implica esto en la práctica:
+
+1. Debes tramitar un **visado de residencia para investigación nacional (código RIN)**, no un visado de estudios.
+2. **Antes** del visado es necesario obtener una **autorización de residencia para investigación nacional** (art. 72.2.b de la Ley 14/2013), que tramita la **Unidad de Grandes Empresas y Colectivos Estratégicos (UGE-CE)**.
+3. Según la [sede electrónica de la UGE-CE](https://sede.inclusion.gob.es/w/presentacion-solicitudes-autorizacion-residencia), en el caso de autorizaciones de **investigador** la solicitud **debe presentarla la entidad española de acogida**, es decir, **la UPM**, no el propio interesado.
+4. El consulado o embajada española **no te dará cita para el visado** hasta que puedas adjuntar la autorización de residencia ya concedida.
+
+> [!IMPORTANT]
+> La **CAPDIB no interviene en este trámite** y no puede iniciarlo. La solicitud ante la UGE-CE la inicia telemáticamente la UPM como entidad receptora.
+>
+> 📧 Los estudiantes afectados deben contactar directamente con **`atencion.internacional@upm.es`**.
+
+**Recomendación para estudiantes y directores:** iniciad este trámite **con la máxima antelación posible**, ya que suma dos procedimientos consecutivos (autorización de residencia + visado) y puede condicionar la fecha real de incorporación. La **preadmisión** sigue siendo el documento útil para arrancar estas gestiones.
 
 ---
 

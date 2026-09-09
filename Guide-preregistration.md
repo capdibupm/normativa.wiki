@@ -1,7 +1,7 @@
 # 🎓 Quick guide for pre-registration in the PhD program
 
 ---
-*Date of last update: 2025-06-25*
+*Date of last update: 2026-09-09*
 
 Are you a student interested in pursuing a PhD in the **Biomedical Engineering** program? If so, check out this quick guide.
 
@@ -57,6 +57,27 @@ Students may be admitted **outside the regular period**, provided there are avai
 - A **pre-admission** only indicates that you meet the basic requirements, but **does not guarantee** a spot in the program. It is useful for scholarship or visa applications.
 - **Conditional admission** allows you to begin the process even if you have not yet received your official Master’s degree. Once obtained, you must **submit proof by emailing** `doctorado@upm.es` to proceed with the self-enrolment.
 - The official start date indicated in your admission letter (October 1st or March 1st) **marks the beginning of your doctoral time count**.
+
+### 🛂 Non-EU students: new research visa (RIN)
+
+> [!WARNING]
+> **Important change as of 10 August 2026.** If you need a visa to come to Spain, you must **no longer apply for a student stay visa**.
+
+Under the Spanish Qualifications Framework for Higher Education (MECES), people pursuing a PhD in Spain **are considered researchers** and Article 72 of Law 14/2013, of 27 September, on support for entrepreneurs and their internationalisation applies to them. PhD candidates are therefore **no longer regarded as students for visa purposes**.
+
+What this means in practice:
+
+1. You must apply for a **national research residence visa (RIN code)**, not a study visa.
+2. **Before** the visa, you need a **national research residence authorisation** (Art. 72.2.b of Law 14/2013), processed by the **Large Companies and Strategic Groups Unit (UGE-CE)**.
+3. According to the [UGE-CE electronic office](https://sede.inclusion.gob.es/w/presentacion-solicitudes-autorizacion-residencia), for **researcher** authorisations the application **must be submitted by the Spanish host institution**, i.e. **UPM**, and not by the applicant.
+4. The Spanish consulate or embassy **will not grant you a visa appointment** until you can attach the granted residence authorisation.
+
+> [!IMPORTANT]
+> **CAPDIB is not involved in this procedure** and cannot start it. The application before the UGE-CE is filed online by UPM as the host entity.
+>
+> 📧 Affected students must contact **`atencion.internacional@upm.es`** directly.
+
+**Advice for students and supervisors:** start this procedure **as early as possible**, since it involves two consecutive processes (residence authorisation + visa) and may affect your actual starting date. The **pre-admission** letter remains the useful document to begin these steps.
 
 ---
 
