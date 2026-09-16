@@ -1,7 +1,7 @@
 # Proceso de presentación de tesis
 
 ---
-*Fecha de última actualización: 2026-05-13*
+*Fecha de última actualización: 2026-09-16*
 
 ## Introducción
 
@@ -94,6 +94,13 @@ Por tanto, durante la **Evaluación Previa** también se recomienda completar:
 ![Depósito y exposición pública](images/deposit_es.png)
 
 Una vez aprobada la **Evaluación Previa**, el doctorando procede con la **solicitud de depósito**. Si el comité de expertos y el tribunal están bien seleccionados, estos documentos pueden prepararse en paralelo.
+
+> [!WARNING]
+> **Antes de depositar la tesis debes formalizar y pagar la matrícula de defensa.** También debes estar al corriente del pago de la **tutela académica de todos los cursos**, incluido el curso actual. Si tienes alguna anualidad pendiente, tendrás que abonarla en ese momento.
+>
+> En palabras sencillas: cuando la CAPD autorice definitivamente la tramitación de tu tesis, comprueba que has pagado tanto la **matrícula de defensa** como todas las **matrículas anuales de tutela académica**. Debes hacerlo **antes de efectuar el depósito en Thesis**.
+>
+> Esta obligación está recogida en el **artículo 23, «Matrícula de la defensa de la tesis doctoral»**, del [Reglamento de elaboración y evaluación de la tesis doctoral de la UPM](https://www.upm.es/sfs/Rectorado/Vicerrectorado%20de%20Investigacion/Doctorado/Normativa/Documentos/Reglamento%20de%20Elaboraci%C3%B3n%20y%20Evaluacion%20de%20Tesis.pdf).
 
 > ⚠️ El alumno lo que en realidad hace es una SOLICITUD de depósito. **Cuando el alumno, y sus directores, cierran la SOLICITUD de depósito en Thesis, deja de correr el tiempo para el alumno. La fecha límite que indica Thesis** es en realidad la fecha límite para solicitar depósito. Esto es para que el límite temporal dependa solo del alumno y tutores y no de los tiempos de la CAPD y la EID.
 

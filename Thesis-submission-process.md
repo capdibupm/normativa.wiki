@@ -1,7 +1,7 @@
 # Thesis submission process
 
 ---
-*Date of last update: 2026-05-13*
+*Date of last update: 2026-09-16*
 
 ## Introduction
 
@@ -86,6 +86,13 @@ Therefore, during **Preliminary Evaluation**, you must also:
 ![Deposit request](images/deposit_en.png)
 
 Once the **Preliminary Evaluation** is approved, the doctoral candidate proceeds with the **deposit request**. If the expert committee and tribunal are well selected, these documents can be prepared in parallel.
+
+> [!WARNING]
+> **Before depositing your thesis, you must formally enrol for the thesis defense and pay the corresponding fee.** You must also be up to date with the **annual academic supervision fees for every academic year**, including the current year. Any outstanding annual fees must be paid at this point.
+>
+> In simple terms: once the CAPD has given its final authorization to process your thesis, check that you have paid both the **thesis defense enrolment fee** and all **annual academic supervision fees**. You must do this **before submitting the thesis deposit in Thesis**.
+>
+> This requirement is established in **Article 23, “Enrolment for the doctoral thesis defense”**, of the [UPM Regulations for the Preparation and Evaluation of Doctoral Theses](https://www.upm.es/sfs/Rectorado/Vicerrectorado%20de%20Investigacion/Doctorado/Normativa/Documentos/Reglamento%20de%20Elaboraci%C3%B3n%20y%20Evaluacion%20de%20Tesis.pdf).
 
 > ⚠️ The candidate is actually making a deposit REQUEST. **When the candidate and their supervisors submit the DEPOSIT REQUEST in Thesis, the candidate's deadline stops running. The date indicated in Thesis** is actually the deadline to request the deposit. This ensures that the time limit depends solely on the candidate and supervisors, not on CAPD and EID timelines.
 
