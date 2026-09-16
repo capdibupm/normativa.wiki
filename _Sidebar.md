@@ -8,6 +8,7 @@
   - [Codirección](https://github.com/capdibupm/normativa/wiki/Codireccion)
   - [Baja voluntaria](https://github.com/capdibupm/normativa/wiki/Baja-voluntaria)
   - [Estancias internacionales](https://github.com/capdibupm/normativa/wiki/Estancias-internacionales)
+  - [Prórroga para el depósito de la tesis](https://github.com/capdibupm/normativa/wiki/Prorroga-deposito-tesis)
   - [Evaluación previa, solicitud de depósito y defensa de tesis](https://github.com/capdibupm/normativa/wiki/Proceso-de-presentacion-de-tesis)
 - [Procedures in English](https://github.com/capdibupm/normativa/wiki/Thesis-procedures-CAPDIB)
   - [Quick guide for pre-registration](https://github.com/capdibupm/normativa/wiki/Guide-preregistration)
@@ -16,4 +17,5 @@
   - [Coadvisorship](https://github.com/capdibupm/normativa/wiki/Coadvisorship)
   - [Voluntary withdrawal](https://github.com/capdibupm/normativa/wiki/Voluntary-withdrawal)
   - [International research stays](https://github.com/capdibupm/normativa/wiki/International-research-stays)
+  - [Thesis submission extension](https://github.com/capdibupm/normativa/wiki/Thesis-deposit-extension)
   - [Previous evaluation, thesis deposit request and defense](https://github.com/capdibupm/normativa/wiki/Thesis-submission-process)
