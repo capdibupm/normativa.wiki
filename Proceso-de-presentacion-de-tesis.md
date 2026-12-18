@@ -108,9 +108,9 @@ Una vez aprobada la **Evaluación Previa**, el doctorando procede con la **solic
 
 El borrador de la **evaluación previa** solo se revisa en **formato y diseño** (portada, plantilla, datos del programa). La versión que importa para los evaluadores externos es la que subes en la **solicitud de depósito**: es la que se les envía.
 
-Según la normativa, después del depósito es la CAPD quien sube a Thesis el documento definitivo para exposición pública, junto con los formularios de los evaluadores externos. En la práctica casi siempre se adelanta todo y se hace en un único paso. Puedes elegir:
+La versión definitiva de la tesis (el ejemplar para exposición pública) y los formularios de los evaluadores externos **siempre los sube a Thesis la CAPD**, no el doctorando. Lo que cambia es qué versión subes tú en la solicitud de depósito. Puedes elegir:
 
-- **Opción A, todo en un paso (lo habitual).** Antes de solicitar el depósito ya tienes los informes de los evaluadores externos y has corregido la tesis. En la solicitud de depósito subes la versión final y toda la documentación (formularios 05, 07, 08, 09 y, si aplican, 10 y 99). La CAPD la revisa en su siguiente reunión y la envía a la EID.
+- **Opción A, todo en un paso (lo habitual).** Antes de solicitar el depósito ya tienes los informes de los evaluadores externos y has corregido la tesis. En la solicitud de depósito subes la versión final y toda la documentación (formularios 05, 07, 08, 09 y, si aplican, 10 y 99). La CAPD la revisa en su siguiente reunión, sube a Thesis esa misma versión como definitiva y la envía a la EID.
 - **Opción B, en dos tiempos (si vas justo de plazo).**
     1. Solicitas el depósito en Thesis, antes de la fecha límite, con la **versión que se enviará a los evaluadores externos**. Al cerrar la solicitud **deja de correr tu plazo**: la fecha límite de Thesis ya no te bloquea.
     2. Los evaluadores externos emiten sus informes y corriges la tesis.
@@ -130,9 +130,10 @@ flowchart TD
     B1 --> STOP(["Deja de correr tu plazo"])
     STOP --> B2["Evaluadores externos: informes<br/>Tú: corriges la tesis"]
     B2 --> B3["Envías por correo la tesis definitiva,<br/>la respuesta (F09) y los formularios que falten"]
-    B3 --> B4["La CAPD lo incluye en su siguiente reunión<br/>y sube a Thesis los documentos definitivos"]
-    B4 --> EID
-    CAPD --> EID["La EID revisa"]
+    B3 --> B4["La CAPD lo incluye en su siguiente reunión"]
+    B4 --> UP
+    CAPD --> UP["La CAPD sube a Thesis la versión definitiva<br/>y los formularios"]
+    UP --> EID["La EID revisa"]
     EID --> EXP["Exposición pública (15 días naturales)"]
     EXP --> DEF["Autorización de la defensa (CAD-TIC)"]
 ```

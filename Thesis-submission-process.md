@@ -100,9 +100,9 @@ Once the **Preliminary Evaluation** is approved, the doctoral candidate proceeds
 
 The **preliminary evaluation** draft is only checked for **format and layout** (cover, template, programme details). The version that matters for the external reviewers is the one you upload in the **deposit request**: that is the one sent to them.
 
-According to the regulations, after the deposit it is the CAPD that uploads to Thesis the final document for public exhibition, together with the external reviewers' forms. In practice, almost everything is done in advance in a single step. You can choose:
+The final version of the thesis (the copy for public exhibition) and the external reviewers' forms are **always uploaded to Thesis by the CAPD**, not by the candidate. What changes is which version you upload in the deposit request. You can choose:
 
-- **Option A, everything in one step (the usual way).** Before requesting the deposit you already have the external reviewers' reports and have corrected the thesis. In the deposit request you upload the final version and all the documents (forms 05, 07, 08, 09 and, where applicable, 10 and 99). The CAPD reviews it at its next meeting and sends it to the EID.
+- **Option A, everything in one step (the usual way).** Before requesting the deposit you already have the external reviewers' reports and have corrected the thesis. In the deposit request you upload the final version and all the documents (forms 05, 07, 08, 09 and, where applicable, 10 and 99). The CAPD reviews it at its next meeting, uploads that same version to Thesis as the final one and sends it to the EID.
 - **Option B, in two stages (if you are short of time).**
     1. You request the deposit in Thesis, before the deadline, with the **version that will be sent to the external reviewers**. Once you submit the request, **your deadline stops running**: the Thesis deadline no longer blocks you.
     2. The external reviewers issue their reports and you correct the thesis.
@@ -122,9 +122,10 @@ flowchart TD
     B1 --> STOP(["Your deadline stops running"])
     STOP --> B2["External reviewers: reports<br/>You: correct the thesis"]
     B2 --> B3["Email the final thesis,<br/>the response (F09) and any missing forms"]
-    B3 --> B4["The CAPD includes it in its next meeting<br/>and uploads the final documents to Thesis"]
-    B4 --> EID
-    CAPD --> EID["The EID reviews it"]
+    B3 --> B4["The CAPD includes it in its next meeting"]
+    B4 --> UP
+    CAPD --> UP["The CAPD uploads the final version<br/>and the forms to Thesis"]
+    UP --> EID["The EID reviews it"]
     EID --> EXP["Public exhibition (15 calendar days)"]
     EXP --> DEF["Defense authorization (CAD-TIC)"]
 ```
