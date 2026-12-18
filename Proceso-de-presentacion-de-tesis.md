@@ -136,6 +136,11 @@ flowchart TD
     UP --> EID["La EID revisa"]
     EID --> EXP["Exposición pública (15 días naturales)"]
     EXP --> DEF["Autorización de la defensa (CAD-TIC)"]
+    classDef paso fill:#fffedb,stroke:#ff0000,stroke-width:3px,color:#000
+    classDef aviso fill:#f0a30a,stroke:#bd7000,stroke-width:3px,color:#000
+    class EP,Q,A1,CAPD,B1,B2,B3,B4,UP,EID,DEF paso
+    class STOP,EXP aviso
+    linkStyle default stroke:#ff0000,stroke-width:2px
 ```
 
 El candidato trabajará de forma iterativa con el comité de expertos en el documento de tesis hasta obtener la versión final.
