@@ -1,7 +1,7 @@
 # Proceso de presentación de tesis
 
 ---
-*Fecha de última actualización: 2026-09-16*
+*Fecha de última actualización: 2026-12-18*
 
 ## Introducción
 
@@ -66,7 +66,7 @@ Este paso es imprescindible para poder continuar con el proceso. Sin la aprobaci
 3. Rellena el documento de actividades: **`solicitud_y_documento_de_actividades_formativas_DIB.docx`** y adjunta los justificantes correspondientes.
 4. Si solicitas confidencialidad en *Thesis*, completa y envía: **`Formulario_03_compromiso de confidencialidad.docx`**. Si no, borra la carpeta `2_confidencialidad`.
 5. Si solicitas la mención de **Doctorado Industrial**, **adjunta un informe final** firmado por el candidato, el representante de la empresa y el/los director/es. *(No existe plantilla.)* Si no, borra la carpeta `3_justificacion_doctorado_industrial`.
-6. **Adjunta el borrador de tu tesis** en la carpeta `borrador_de_tesis`. Ha de ser la misma versión que enviarás al comité de expertos.
+6. **Adjunta el borrador de tu tesis** en la carpeta `borrador_de_tesis`. En la evaluación previa solo se revisan su formato y diseño; la versión que se envía a los evaluadores externos es la que subes en la solicitud de depósito.
 7. **Si optas a mención internacional**, en este punto completa y envía **`Formulario_07_informe_idoneidad_evaluador_internacional.docx`**. Ha de haber **un documento por cada evaluador internacional**. Si no, borra la carpeta `Formulario_07` de la carpeta `1_formularios_evaluacion_previa`.
 
 > Aunque en la teoría las CAPD seleccionan a los evaluadores externos y el tribunal, en la práctica esto no es real. Tú y tus directores conocéis mejor a los expertos en vuestra área que cualquier miembro de la CAPD, especialmente dada la diversidad de nuestro Programa de Doctorado. Por ello, **los doctorandos y sus directores son responsables de identificar y contactar a los expertos y miembros del tribunal**.
@@ -103,6 +103,39 @@ Una vez aprobada la **Evaluación Previa**, el doctorando procede con la **solic
 > Esta obligación está recogida en el **artículo 23, «Matrícula de la defensa de la tesis doctoral»**, del [Reglamento de elaboración y evaluación de la tesis doctoral de la UPM](https://www.upm.es/sfs/Rectorado/Vicerrectorado%20de%20Investigacion/Doctorado/Normativa/Documentos/Reglamento%20de%20Elaboraci%C3%B3n%20y%20Evaluacion%20de%20Tesis.pdf).
 
 > ⚠️ El alumno lo que en realidad hace es una SOLICITUD de depósito. **Cuando el alumno, y sus directores, cierran la SOLICITUD de depósito en Thesis, deja de correr el tiempo para el alumno. La fecha límite que indica Thesis** es en realidad la fecha límite para solicitar depósito. Esto es para que el límite temporal dependa solo del alumno y tutores y no de los tiempos de la CAPD y la EID.
+
+### Dos formas de completar el depósito
+
+El borrador de la **evaluación previa** solo se revisa en **formato y diseño** (portada, plantilla, datos del programa). La versión que importa para los evaluadores externos es la que subes en la **solicitud de depósito**: es la que se les envía.
+
+Según la normativa, después del depósito es la CAPD quien sube a Thesis el documento definitivo para exposición pública, junto con los formularios de los evaluadores externos. En la práctica casi siempre se adelanta todo y se hace en un único paso. Puedes elegir:
+
+- **Opción A, todo en un paso (lo habitual).** Antes de solicitar el depósito ya tienes los informes de los evaluadores externos y has corregido la tesis. En la solicitud de depósito subes la versión final y toda la documentación (formularios 05, 07, 08, 09 y, si aplican, 10 y 99). La CAPD la revisa en su siguiente reunión y la envía a la EID.
+- **Opción B, en dos tiempos (si vas justo de plazo).**
+    1. Solicitas el depósito en Thesis, antes de la fecha límite, con la **versión que se enviará a los evaluadores externos**. Al cerrar la solicitud **deja de correr tu plazo**: la fecha límite de Thesis ya no te bloquea.
+    2. Los evaluadores externos emiten sus informes y corriges la tesis.
+    3. Envías por correo a `pd.ingbiomed@upm.es`, con copia a `j.pagan@upm.es`, la **tesis definitiva** (el ejemplar para exposición pública), la respuesta a los evaluadores (formulario 09) y los formularios que falten (07, 08…).
+    4. La CAPD lo incluye en el orden del día de su siguiente reunión y **es la CAPD quien sube a Thesis** la tesis definitiva y los formularios.
+    5. La EID revisa y, si todo es correcto, la tesis pasa a exposición pública y sigue el proceso normal.
+
+> [!NOTE]
+> En la opción B, el tiempo entre tu solicitud de depósito y la reunión de la CAPD que sube los documentos definitivos **no está fijado**: depende de cuándo le envíes la documentación y de cuándo se reúna la CAPD. No pierdes tu plazo, pero **la fecha de defensa se retrasa**. Si tienes prisa por defender, usa la opción A.
+
+```mermaid
+flowchart TD
+    EP["Evaluación previa aprobada<br/>(borrador: solo formato y diseño)"] --> Q{"¿Tienes ya los informes de<br/>los evaluadores externos<br/>y la tesis corregida?"}
+    Q -- "Sí: opción A" --> A1["Solicitas el depósito en Thesis<br/>con la versión final y todos los formularios"]
+    A1 --> CAPD["La CAPD revisa en su siguiente reunión"]
+    Q -- "No: opción B" --> B1["Solicitas el depósito en Thesis<br/>con la versión para los evaluadores externos"]
+    B1 --> STOP(["Deja de correr tu plazo"])
+    STOP --> B2["Evaluadores externos: informes<br/>Tú: corriges la tesis"]
+    B2 --> B3["Envías por correo la tesis definitiva,<br/>la respuesta (F09) y los formularios que falten"]
+    B3 --> B4["La CAPD lo incluye en su siguiente reunión<br/>y sube a Thesis los documentos definitivos"]
+    B4 --> EID
+    CAPD --> EID["La EID revisa"]
+    EID --> EXP["Exposición pública (15 días naturales)"]
+    EXP --> DEF["Autorización de la defensa (CAD-TIC)"]
+```
 
 El candidato trabajará de forma iterativa con el comité de expertos en el documento de tesis hasta obtener la versión final.
 

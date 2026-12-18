@@ -1,7 +1,7 @@
 # Thesis submission process
 
 ---
-*Date of last update: 2026-09-16*
+*Date of last update: 2026-12-18*
 
 ## Introduction
 
@@ -55,7 +55,7 @@ This step is essential to continue with the process. Without the approval of the
 2. Complete the spreadsheet: **`indicios_calidad_programa_DIB.xlsx`**.
 3. Complete the activity document: **`solicitud_y_documento_de_actividades_formativas_DIB.docx`** and attach the corresponding justification documents.
 4. If requesting confidentiality in *Thesis*, complete and submit: **`Formulario_03_compromiso de confidencialidad.docx`**. If not, delete the `2_confidencialidad` folder.
-5. **Attach the draft of your thesis**. It has to be the same version you will send to the expert committee.
+5. **Attach the draft of your thesis**. In the preliminary evaluation only its format and layout are checked; the version sent to the external reviewers is the one you upload in the deposit request.
 6. If applying for a **Doctorado Industrial mention**, **attach a final report** signed by the candidate, the company representative, and the director(s). *(No template available.)* If not, delete the `3_justificacion_doctorado_industrial` folder.
 7. **If applying for an international mention**, complete and submit **`Formulario_07_informe_idoneidad_evaluador_internacional.docx`**. **One document per international reviewer**. If not, delete the `Formulario_07` folder from the `1_formularios_evaluacion_previa` folder.
 
@@ -95,6 +95,39 @@ Once the **Preliminary Evaluation** is approved, the doctoral candidate proceeds
 > This requirement is established in **Article 23, “Enrolment for the doctoral thesis defense”**, of the [UPM Regulations for the Preparation and Evaluation of Doctoral Theses](https://www.upm.es/sfs/Rectorado/Vicerrectorado%20de%20Investigacion/Doctorado/Normativa/Documentos/Reglamento%20de%20Elaboraci%C3%B3n%20y%20Evaluacion%20de%20Tesis.pdf).
 
 > ⚠️ The candidate is actually making a deposit REQUEST. **When the candidate and their supervisors submit the DEPOSIT REQUEST in Thesis, the candidate's deadline stops running. The date indicated in Thesis** is actually the deadline to request the deposit. This ensures that the time limit depends solely on the candidate and supervisors, not on CAPD and EID timelines.
+
+### Two ways to complete the deposit
+
+The **preliminary evaluation** draft is only checked for **format and layout** (cover, template, programme details). The version that matters for the external reviewers is the one you upload in the **deposit request**: that is the one sent to them.
+
+According to the regulations, after the deposit it is the CAPD that uploads to Thesis the final document for public exhibition, together with the external reviewers' forms. In practice, almost everything is done in advance in a single step. You can choose:
+
+- **Option A, everything in one step (the usual way).** Before requesting the deposit you already have the external reviewers' reports and have corrected the thesis. In the deposit request you upload the final version and all the documents (forms 05, 07, 08, 09 and, where applicable, 10 and 99). The CAPD reviews it at its next meeting and sends it to the EID.
+- **Option B, in two stages (if you are short of time).**
+    1. You request the deposit in Thesis, before the deadline, with the **version that will be sent to the external reviewers**. Once you submit the request, **your deadline stops running**: the Thesis deadline no longer blocks you.
+    2. The external reviewers issue their reports and you correct the thesis.
+    3. You email `pd.ingbiomed@upm.es`, with a copy to `j.pagan@upm.es`, the **final thesis** (the copy for public exhibition), the response to the reviewers (form 09) and any missing forms (07, 08…).
+    4. The CAPD includes it in the agenda of its next meeting and **the CAPD uploads** the final thesis and the forms to Thesis.
+    5. The EID reviews it and, if everything is correct, the thesis goes on public exhibition and the usual process continues.
+
+> [!NOTE]
+> In option B, the time between your deposit request and the CAPD meeting that uploads the final documents is **not fixed**: it depends on when you send the documents and when the CAPD meets. You do not lose your deadline, but **your defense date is delayed**. If you are in a hurry to defend, use option A.
+
+```mermaid
+flowchart TD
+    EP["Preliminary evaluation approved<br/>(draft: format and layout only)"] --> Q{"Do you already have the<br/>external reviewers' reports<br/>and the corrected thesis?"}
+    Q -- "Yes: option A" --> A1["Request the deposit in Thesis<br/>with the final version and all forms"]
+    A1 --> CAPD["The CAPD reviews it at its next meeting"]
+    Q -- "No: option B" --> B1["Request the deposit in Thesis<br/>with the version for the external reviewers"]
+    B1 --> STOP(["Your deadline stops running"])
+    STOP --> B2["External reviewers: reports<br/>You: correct the thesis"]
+    B2 --> B3["Email the final thesis,<br/>the response (F09) and any missing forms"]
+    B3 --> B4["The CAPD includes it in its next meeting<br/>and uploads the final documents to Thesis"]
+    B4 --> EID
+    CAPD --> EID["The EID reviews it"]
+    EID --> EXP["Public exhibition (15 calendar days)"]
+    EXP --> DEF["Defense authorization (CAD-TIC)"]
+```
 
 The candidate will work iteratively with the expert committee on the thesis document until the final version is ready.
 
